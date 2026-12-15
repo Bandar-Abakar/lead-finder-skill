@@ -105,3 +105,32 @@ Caps, applied after the sum:
 Ties: prefer a business-to-business buyer over a consumer-side partner (an order is worth more than a referral), then the nearer one, then the one with the more recent ad.
 
 Worked: a commercial cleaner in Leeds and a Leeds dental clinic that lists `cleaning-services` fourth, advertised last week, has a role inbox and 12 ads: 2 + 3 + 1 + 1 + 1 = 8, potential 5. The same clinic in Glasgow: local trade, different region, capped at 2.
+
+## Fit, timing and proof (shown with every match)
+
+- **Fit 1-5**: the right business. Need strength plus distance, plus 1 when partner ads speak to the same audience (two or more shared audience words, such as "engaged couples").
+- **Timing 1-5**: whether now is the moment. The newest ad is this week 5, this month 4, this quarter 3, older 2, unknown 1. Add 1 for a new advertiser (first ad under 60 days old: setting up and choosing suppliers now). Add 1 for momentum (3+ ads, most of them running now). A perfect fit with timing 2 is worth a page mention, not an email.
+- **Proof**: high when the business's own description or products mention the matched thing or moment. Medium when its text doesn't mention it. Low when we only know its kind. For generic needs (marketing, ads, websites), an ad running now is the proof. **Only high-proof businesses are named in a message.**
+- **Missing data is not a miss.** A blank city means "can't tell", not "far away". It caps a local match at 3 (shown, not named) instead of dropping it.
+- **Never named:** chains and platforms (over 200 ads, department stores, marketplaces), businesses in another country (except as suppliers), anyone already contacted or on the do-not-contact list, and the sender's own trade under another name.
+
+## Email copy (check every draft with `node scripts/leads.js --qa <file>`)
+
+1. 50-90 words in the body. Three sentences about them for every one about us.
+2. Start with the hope. Then name the three proven businesses with one plain fact each ("put up a new ad on 8 December"). Never invent a fact; every named fact must come from their own ad.
+3. Make a reply possible in five words or fewer: end with a yes/no question, or a numbered choice ("reply 1 for buyers, 2 for partners").
+4. **Swap test:** put another kind's name into the email. If it still reads fine, it is too generic, so rewrite it.
+5. No numbers about our own directory, no hype words, no em dashes, no fake "Re:" or "Fwd:" subjects, and no open or click tracking.
+6. A one-time-email line with a "no thanks" opt-out. One email per business per campaign, never to more than one inbox at the same website.
+7. One idea per email: buyers or partners, not both.
+8. Health and legal trades: "recommend" or "refer", never "pay per referral". Never single out a trait like a health condition or financial trouble.
+9. Never send to senders in consent-first countries (DE, IT, AT, PL). In the UK, write only to companies, never to sole traders.
+
+## Before a batch goes out
+
+`node scripts/leads.js --batch 25` picks the senders and writes `<MARKET_DIR>/outreach/batch-<date>.json` with an A-F grade:
+- 50% of the grade is senders with three proven names, 30% is all of them rated 5★, 10% is one per website, and 10% is no consent-first countries.
+- Below C: do not send.
+- The owner reviews the batch, wording included, before anything is sent.
+
+**Calibration:** for the first batches, the owner marks every named match good or bad. Change the map or the caps until two batches in a row need no corrections. Once replies come in, compare them with the ratings and reweight.

@@ -15,19 +15,27 @@ Turns a list of businesses into "who should talk to whom, and why".
   - **Buyer:** B needs a thing A sells.
   - **Supplier:** the reverse.
   - **Partner:** A and B share a moment, are not the same trade (their top needs differ) and don't sell the same things.
-- **Potential 1-5** (`references/HOPES.md`): need strength, distance (city, region or country), recent activity, a verified inbox and size, with caps. Distance only counts for trades done on site and for local moments.
+- **Every match gets four scores** (`references/HOPES.md`):
+  - **Rating 1-5**, plus **fit** (the right business) and **timing** (now is the moment). Timing comes from the newest ad, whether the business is a new advertiser, and momentum (most of its ads running now).
+  - **Proof**: does the business's own text mention the matched thing? Only high-proof businesses are named in a message.
+  - Missing data counts as "unknown", never as a miss.
+  - Chains, competitors, other countries (except suppliers) and anyone suppressed are never named.
 
 ## Setup
 Create a folder (`MARKET_DIR`, default `./market`) containing:
 - `things.json` and `moments.json`, copied from `data/`
 - `parts/`, copied from `data/kinds-map/` or written new (below)
 - `businesses.json`: one row per business, `{ k, n, d, kinds: [kind slugs], country, city, region, ads, act, email, emailKind }`. `act` is the number of ads or listings active now. `email` is a verified address, if you have one. `emailKind` is `role` or `personal`.
+- Add `first` and `last` (dates of the oldest and newest ad or listing), `au` (who its ads speak to) and `txt` (its own description and products) for timing, proof and audience overlap.
 - optional `kinds.json`: `[{ kind, n }]`, the business count per kind, so big markets rank first.
+- optional `suppress.json`: `{ sent: [{email}], doNotContact: [email or domain] }`. These are never named and never picked as senders.
 
 Run:
 - `MARKET_DIR=./market node scripts/market.js` checks the map; it must report 0 unknown things.
 - `node scripts/market.js <kind>` shows the buyer and supplier chains for a kind.
-- `node scripts/leads.js <domain|key|name> [n]` gives the rated buyers, partners and suppliers for one business.
+- `node scripts/leads.js <domain|key|name> [n]` gives the rated buyers, partners and suppliers for one business, with fit, timing and proof.
+- `node scripts/leads.js --batch 25` picks outreach senders with 3+ proven 4-5★ matches and grades the list A-F. Below C, don't send.
+- `node scripts/leads.js --qa draft.txt` checks an email draft: 50-90 words, a question, an opt-out, no hype, no em dashes, no numbers about you.
 - Set `MARKET_IMPLIED=marketing,paid-ads,websites` when every business in your list advertises, because that proves those needs. A seller of marketing then treats every business as a real buyer.
 
 ## Writing or extending the map
@@ -38,6 +46,8 @@ Run:
 - After a change, check chains for a few kinds of different types and fix the ones that make no sense.
 
 ## Using it for outreach
-- The hope opens with the recipient's customers and who already has them. Name 3 real businesses rated 5★, or 4★ when there aren't enough, and check each by hand.
-- Never use competitor lists or numbers about your own service, and avoid hype (see `references/HOPES.md`).
-- Contact people lawfully and politely: role or verified inboxes only, small daily batches, a clear opt-out, and a log of every contact. In health and legal trades, say "refer", never "pay per referral".
+- The email opens with the hope: the recipient's customers and who already has them. Then name the 3 proven businesses from the batch, each with one real fact from its own ad. End with a question that can be answered in five words or fewer. Follow "Email copy" in `references/HOPES.md`, including the swap test.
+- Calibrate first: a person marks the named matches good or bad. Adjust the map or the caps until two batches in a row need no corrections.
+- Contact people lawfully and politely: role or verified inboxes only, small daily batches, a clear opt-out, one inbox per website, and a log of every contact.
+  - Never send to consent-first countries (DE, IT, AT, PL), or to UK sole traders.
+  - In health and legal trades, say "refer", never "pay per referral".

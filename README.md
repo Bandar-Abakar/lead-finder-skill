@@ -6,7 +6,11 @@ Find out who needs whom in any list of businesses:
 - **Suppliers**: who sells what you need.
 - **Partners**: who meets your customer at the same moment, nearby. A ring shop partners with the wedding venue, florist and photographer in its town.
 
-Every match gets a **1-5 potential**, worked out from how strong the need is, how close the two businesses are (same city, region or country), whether the business is active now, and whether it has a verified inbox. Every business kind also gets a short **hope line**: a believable promise that names its real customers, written for outreach.
+Every match gets a **1-5 rating**, split into **fit** (is it the right business: need and distance) and **timing** (is now the moment: newest ad, new advertiser, momentum). It also gets a **proof** level from the business's own words, so a message only names businesses the data really supports.
+
+Every business kind gets a short **hope line**: a believable promise that names its real customers.
+
+`--batch` picks outreach senders and grades the list A-F. `--qa` checks email drafts against copy rules.
 
 ## Install
 
@@ -39,6 +43,15 @@ The demo businesses are made up.
 | `scripts/leads.js` | Rated buyers, partners and suppliers for one business |
 
 You need Node 18 or newer. There are no dependencies.
+
+## Credits
+
+Some ideas are adapted, as ideas only with no copied text, from open-source go-to-market skills:
+- separate fit and urgency scores, and treating missing data as unknown (saberapp/skills, borghei/Claude-Skills)
+- a list grade before sending, and copy rules (growthenginenowoslawski/coldoutboundskills)
+- recency weighting (Cold-IQ)
+- the swap test and lead confidence (coreyhaines31/marketingskills)
+- suppression before outreach (ericosiu/ai-marketing-skills)
 
 ## License
 
