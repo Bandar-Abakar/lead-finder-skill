@@ -1,0 +1,17 @@
+{
+ "good": [
+  "engagement-rings>wedding-venues>partner",
+  "engagement-rings>florists>partner",
+  "engagement-rings>wedding-photography>partner",
+  "wholesale-jewelry>engagement-rings>buyer",
+  "roofing-contractor>real-estate-agency>partner",
+  "roofing-contractor>solar-energy-installer>partner",
+  "marketing-agency>real-estate-agency>buyer",
+  "marketing-agency>roofing-contractor>buyer",
+  "marketing-agency>solar-energy-installer>buyer",
+  "printing>real-estate-agency>buyer"
+ ],
+ "bad": {
+  "marketing-agency>printing>buyer": "demo: judged a stretch"
+ }
+}
