@@ -1,0 +1,4111 @@
+{
+ "real-estate": {
+  "sells": [
+   "real-estate-services",
+   "property-management",
+   "client-referrals"
+  ],
+  "to": "both",
+  "needs": [
+   "mortgage-lending",
+   "photo-video",
+   "crm-software",
+   "lead-generation",
+   "legal",
+   "signage-displays",
+   "client-referrals"
+  ],
+  "moments": [
+   "buying-a-home",
+   "selling-a-home",
+   "moving-house",
+   "property-investing"
+  ],
+  "hope": "Home buyers talk to mortgage brokers and home builders before they pick an agent. Those near you are advertising for the same buyers, so agree to swap referrals.",
+  "partner": "Mortgage brokers near you — buyers get a loan agreed before they view. Swap referrals: they send approved buyers ready to view, you send buyers who still need finance.",
+  "skip": false
+ },
+ "auto-service": {
+  "sells": [
+   "fleet-services"
+  ],
+  "to": "both",
+  "needs": [
+   "auto-parts",
+   "machinery-tools",
+   "booking-software",
+   "uniforms-workwear",
+   "waste-recycling",
+   "business-insurance",
+   "client-referrals"
+  ],
+  "moments": [
+   "car-care",
+   "car-accident",
+   "buying-a-car"
+  ],
+  "hope": "Drivers who bought a used car need a garage within months. Used car dealers and auto insurers near you are advertising to them; ask to be the garage they name.",
+  "partner": "Used car dealers near you — the buyer drives away from the dealer before the first service is due. Swap referrals: the dealer hands out your service voucher, you send customers whose cars are past repair.",
+  "skip": false
+ },
+ "home-and-garden": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "home-goods-wholesale",
+   "plants-flowers",
+   "furniture-fixtures",
+   "wholesale-distribution",
+   "logistics-shipping",
+   "ecommerce-platform"
+  ],
+  "moments": [
+   "furnishing-a-home",
+   "outdoor-living",
+   "seasonal-home-upkeep",
+   "moving-house"
+  ],
+  "hope": "People who just moved furnish and plant within weeks. Estate agents, movers and landscapers near you meet them first and could send them to your shop.",
+  "partner": "Landscapers near you — homeowners hire the landscaper first, then shop for pots, tools and furniture. Shared event: a weekend garden clinic in your shop run by the landscaper.",
+  "skip": false
+ },
+ "spa": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "beauty-wholesale",
+   "salon-spa-equipment",
+   "booking-software",
+   "commercial-laundry",
+   "hospitality-supplies",
+   "staff-training",
+   "payments-pos"
+  ],
+  "moments": [
+   "self-care-day",
+   "gift-giving",
+   "getting-married",
+   "visiting-a-destination"
+  ],
+  "hope": "Brides, hotel guests and gift buyers all want a spa day. Hotels, bridal boutiques and wedding planners near you are advertising to them, so offer a package they can recommend.",
+  "partner": "Hotels near you — guests check in before they look for a treatment and ask the front desk. Ask for a place in the room folder and offer guests a set price.",
+  "skip": false
+ },
+ "health-and-wellness-website": {
+  "sells": [
+   "media-sponsorship",
+   "affiliates-partners"
+  ],
+  "to": "both",
+  "needs": [
+   "content-pr",
+   "affiliates-partners",
+   "pharma-supplements",
+   "ecommerce-platform",
+   "influencers",
+   "hosting-cloud"
+  ],
+  "moments": [
+   "losing-weight",
+   "getting-fit",
+   "self-care-day"
+  ],
+  "hope": "People trying to lose weight or get fit read you first. Supplement brands, fitness apps and nutritionists are advertising for those readers; offer them sponsorship or an affiliate deal.",
+  "partner": "Fitness apps — readers who want to get fit look for advice and a plan in the same week. Co-market: a free trial for your readers, your guides linked inside the app.",
+  "skip": false
+ },
+ "education": {
+  "sells": [
+   "staff-training"
+  ],
+  "to": "both",
+  "needs": [
+   "books-learning-materials",
+   "student-referrals",
+   "software",
+   "computers-devices",
+   "recruitment-staffing",
+   "compliance",
+   "customer-financing"
+  ],
+  "moments": [
+   "career-change",
+   "school-start",
+   "going-to-university"
+  ],
+  "hope": "Parents and career changers ask tutors, career services and student housing providers where to study. Those are advertising now, so ask them to recommend your courses.",
+  "partner": "Career services near you — people changing career ask an adviser what to study before they enrol. Ask for a place on the course list the adviser hands out.",
+  "skip": false
+ },
+ "electronics": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "electronics-wholesale",
+   "computers-devices",
+   "wholesale-distribution",
+   "logistics-shipping",
+   "ecommerce-platform",
+   "customer-financing",
+   "payments-pos"
+  ],
+  "moments": [
+   "gift-giving",
+   "furnishing-a-home",
+   "school-start",
+   "going-to-university"
+  ],
+  "hope": "People moving house or starting university buy electronics that same month. Furniture stores, student housing providers and appliance retailers reach them first; share an offer with them.",
+  "partner": "Student housing providers — students sign for a room before they buy a laptop and a screen. Co-market: a student discount in the housing welcome pack.",
+  "skip": false
+ },
+ "education-website": {
+  "sells": [
+   "staff-training",
+   "books-learning-materials"
+  ],
+  "to": "both",
+  "needs": [
+   "software-development",
+   "hosting-cloud",
+   "content-pr",
+   "affiliates-partners",
+   "student-referrals",
+   "payments-pos"
+  ],
+  "moments": [
+   "career-change",
+   "going-to-university"
+  ],
+  "hope": "Career changers look for a course right after talking to career coaches and recruiters. Those firms are advertising now, so ask them to point learners to your site.",
+  "partner": "Career coaches — people decide to retrain with a coach before they search for a course. Co-market: a discount code the coach gives clients, the coach featured in your emails.",
+  "skip": false
+ },
+ "retail-company": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "wholesale-distribution",
+   "payments-pos",
+   "ecommerce-platform",
+   "logistics-shipping",
+   "packaging",
+   "signage-displays",
+   "commercial-property"
+  ],
+  "moments": [
+   "gift-giving"
+  ],
+  "hope": "Gift shoppers visit several shops in one trip. Toy shops, jewellers and clothing shops near you are advertising to the same shoppers; run a joint offer with them.",
+  "partner": "Toy shops and jewellers near you — gift shoppers work down a list and visit each in turn. Co-marketing: a shared gift guide and a discount for buying at both.",
+  "skip": false
+ },
+ "landscaping": {
+  "sells": [
+   "landscaping"
+  ],
+  "to": "both",
+  "needs": [
+   "plants-flowers",
+   "machinery-tools",
+   "farm-supplies",
+   "fleet-services",
+   "building-materials",
+   "equipment-rental",
+   "booking-software",
+   "client-referrals"
+  ],
+  "moments": [
+   "outdoor-living",
+   "seasonal-home-upkeep",
+   "building-a-home",
+   "selling-a-home"
+  ],
+  "hope": "New homeowners want the garden done after the house. Home builders, estate agents and plant nurseries near you meet them first, so ask to be the landscaper they recommend.",
+  "partner": "Home builders near you — the house is finished before anyone plans the garden. Ask for a place on the builder's handover list and offer its buyers a fixed-price first design.",
+  "skip": false
+ },
+ "hospital": {
+  "sells": [
+   "patient-referrals",
+   "lab-testing"
+  ],
+  "to": "both",
+  "needs": [
+   "medical-equipment",
+   "pharma-supplements",
+   "recruitment-staffing",
+   "medical-billing",
+   "lab-supplies",
+   "commercial-laundry",
+   "cleaning-services",
+   "patient-referrals"
+  ],
+  "moments": [
+   "surgery-or-serious-illness",
+   "injury-recovery",
+   "expecting-a-baby"
+  ],
+  "hope": "Patients reach a hospital through a family doctor or specialist clinic. Practices near you are advertising for new patients; make it easy for them to refer to your departments.",
+  "partner": "Family doctors near you — patients see their own doctor before any hospital. Give each practice a direct referral line and send a discharge report back after every admission.",
+  "skip": false
+ },
+ "automotives": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "vehicles",
+   "auto-parts",
+   "customer-financing",
+   "business-insurance",
+   "crm-software",
+   "lead-generation",
+   "client-referrals"
+  ],
+  "moments": [
+   "buying-a-car",
+   "car-care"
+  ],
+  "hope": "Car buyers sort out finance and insurance before they choose a dealer. Credit unions and auto insurers near you are advertising to them; ask to join their dealer list.",
+  "partner": "Credit unions near you — buyers get a loan approved before they walk onto a forecourt. Ask for a place on the credit union's dealer list and send it buyers who need finance.",
+  "skip": false
+ },
+ "beauty-salon": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "beauty-wholesale",
+   "salon-spa-equipment",
+   "booking-software",
+   "payments-pos",
+   "staff-training",
+   "commercial-laundry",
+   "client-referrals"
+  ],
+  "moments": [
+   "special-occasion-look",
+   "getting-married",
+   "self-care-day",
+   "cosmetic-refresh"
+  ],
+  "hope": "Brides choose a dress and a photographer before they book hair and makeup. Bridal boutiques and photographers near you are advertising to them, so swap referrals.",
+  "partner": "Bridal boutiques near you — brides buy the dress months before they book hair and makeup. Swap referrals: the boutique hands out your trial offer, you send brides who have not chosen a dress.",
+  "skip": false
+ },
+ "restaurant": {
+  "sells": [
+   "catering"
+  ],
+  "to": "both",
+  "needs": [
+   "meat-seafood",
+   "farm-produce",
+   "food-ingredients",
+   "beverages-wholesale",
+   "restaurant-equipment",
+   "refrigeration",
+   "payments-pos",
+   "delivery-courier"
+  ],
+  "moments": [
+   "night-out",
+   "birthday-or-party",
+   "visiting-a-destination",
+   "business-event"
+  ],
+  "hope": "Visitors ask their hotel where to eat, and companies book tables for events. Hotels, tour operators and event planners near you are advertising now; offer them a set menu.",
+  "partner": "Hotels near you — guests check in before they decide where to eat and ask the front desk. Ask for a place on the list the desk hands out and offer guests a welcome drink.",
+  "skip": false
+ },
+ "mba-programs": {
+  "sells": [
+   "staff-training"
+  ],
+  "to": "both",
+  "needs": [
+   "student-referrals",
+   "lead-generation",
+   "crm-software",
+   "books-learning-materials",
+   "customer-financing",
+   "content-pr"
+  ],
+  "moments": [
+   "career-change",
+   "going-to-university"
+  ],
+  "hope": "Managers weighing an MBA talk to career coaches, recruiters and test-prep tutors first. Those firms are advertising now, so ask them to refer applicants to your programme.",
+  "partner": "Career services and coaches — people rethinking their career talk to them before they pick a school. Co-market: a joint webinar on career moves, with your programme as the next step.",
+  "skip": false
+ },
+ "online-mba-programs": {
+  "sells": [
+   "staff-training"
+  ],
+  "to": "both",
+  "needs": [
+   "student-referrals",
+   "lead-generation",
+   "crm-software",
+   "books-learning-materials",
+   "customer-financing",
+   "content-pr"
+  ],
+  "moments": [
+   "career-change",
+   "going-to-university"
+  ],
+  "hope": "Managers weighing an MBA talk to career coaches, recruiters and test-prep tutors first. Those firms are advertising now, so ask them to refer applicants to your programme.",
+  "partner": "Career services and coaches — people rethinking their career talk to them before they pick a school. Co-market: a joint webinar on career moves, with your programme as the next step.",
+  "skip": false
+ },
+ "executive-mba-programs": {
+  "sells": [
+   "staff-training"
+  ],
+  "to": "both",
+  "needs": [
+   "student-referrals",
+   "lead-generation",
+   "crm-software",
+   "books-learning-materials",
+   "customer-financing",
+   "content-pr"
+  ],
+  "moments": [
+   "career-change",
+   "going-to-university"
+  ],
+  "hope": "Managers weighing an MBA talk to career coaches, recruiters and test-prep tutors first. Those firms are advertising now, so ask them to refer applicants to your programme.",
+  "partner": "Career services and coaches — people rethinking their career talk to them before they pick a school. Co-market: a joint webinar on career moves, with your programme as the next step.",
+  "skip": false
+ },
+ "vitamins-supplements": {
+  "sells": [
+   "pharma-supplements"
+  ],
+  "to": "both",
+  "needs": [
+   "contract-manufacturing",
+   "packaging",
+   "lab-testing",
+   "warehousing-fulfillment",
+   "ecommerce-platform",
+   "influencers",
+   "compliance"
+  ],
+  "moments": [
+   "getting-fit",
+   "losing-weight",
+   "self-care-day"
+  ],
+  "hope": "Gyms, nutritionists and pharmacies are advertising to the people who take your supplements. Get on their shelves, or have them recommend you with every plan.",
+  "partner": "Fitness apps — people starting a training plan buy supplements in the same week. Co-market: a discount code inside the app, the app's free trial in your parcels.",
+  "skip": false
+ },
+ "home-design": {
+  "sells": [
+   "interior-design"
+  ],
+  "to": "both",
+  "needs": [
+   "furniture-fixtures",
+   "home-goods-wholesale",
+   "paint-decorating",
+   "software",
+   "photo-video",
+   "construction",
+   "client-referrals"
+  ],
+  "moments": [
+   "furnishing-a-home",
+   "renovating-home",
+   "building-a-home",
+   "buying-a-home"
+  ],
+  "hope": "Homeowners hire a builder or buy a house before they think about design. Home builders, estate agents and renovation contractors near you could bring you in at the start.",
+  "partner": "Home builders near you — buyers sign with the builder before choosing finishes. Ask for a place on the builder's recommended list and offer its buyers a first design consultation.",
+  "skip": false
+ },
+ "crafts": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "art-craft-supplies",
+   "textiles-fabric",
+   "packaging",
+   "ecommerce-platform",
+   "wholesale-distribution",
+   "logistics-shipping"
+  ],
+  "moments": [
+   "creative-hobby",
+   "gift-giving",
+   "kids-activities"
+  ],
+  "hope": "People taking up a craft start with a class. Art course makers and makeup or photography workshops are advertising to them; ask them to send students to you for materials.",
+  "partner": "Online art courses — beginners sign up for lessons before they know what to buy. Co-market: a materials kit made for the course, with the course linked from your shop.",
+  "skip": false
+ },
+ "blogger": {
+  "sells": [
+   "media-sponsorship",
+   "influencers",
+   "content-pr"
+  ],
+  "to": "businesses",
+  "needs": [
+   "affiliates-partners",
+   "hosting-cloud",
+   "photo-video",
+   "seo",
+   "crm-software"
+  ],
+  "moments": [],
+  "hope": "Brands that advertise to your readers already have a budget for reaching them. Offer online shops, app makers and course sellers a sponsored post or an affiliate deal.",
+  "partner": "Newsletter publishers and podcasts — the same readers follow all three, and sponsors buy them one at a time. Co-market: sell one sponsorship package across your blog and their audience.",
+  "skip": false
+ },
+ "marketing-agency": {
+  "sells": [
+   "marketing",
+   "paid-ads",
+   "seo",
+   "social-media",
+   "branding-design"
+  ],
+  "to": "businesses",
+  "needs": [
+   "crm-software",
+   "software",
+   "photo-video",
+   "ai-automation",
+   "lead-generation",
+   "recruitment-staffing",
+   "client-referrals"
+  ],
+  "moments": [
+   "winning-more-customers",
+   "launching-a-product",
+   "starting-a-business",
+   "opening-premises"
+  ],
+  "hope": "Clinics, home-service contractors and law firms are already paying for ads, so the budget exists. Show them what their current campaigns miss and ask for a trial month.",
+  "partner": "Bookkeepers and accountants — a growing business talks to them about budgets before it hires an agency. Swap referrals: they name you when a client wants more sales, you send clients whose books need help.",
+  "skip": false
+ },
+ "digital-marketing-agency": {
+  "sells": [
+   "marketing",
+   "paid-ads",
+   "seo",
+   "social-media",
+   "branding-design"
+  ],
+  "to": "businesses",
+  "needs": [
+   "crm-software",
+   "software",
+   "photo-video",
+   "ai-automation",
+   "lead-generation",
+   "recruitment-staffing",
+   "client-referrals"
+  ],
+  "moments": [
+   "winning-more-customers",
+   "launching-a-product",
+   "starting-a-business",
+   "opening-premises"
+  ],
+  "hope": "Clinics, home-service contractors and law firms are already paying for ads, so the budget exists. Show them what their current campaigns miss and ask for a trial month.",
+  "partner": "Bookkeepers and accountants — a growing business talks to them about budgets before it hires an agency. Swap referrals: they name you when a client wants more sales, you send clients whose books need help.",
+  "skip": false
+ },
+ "laser-hair-removal-clinic": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "medical-equipment",
+   "salon-spa-equipment",
+   "booking-software",
+   "customer-financing",
+   "staff-training",
+   "business-insurance",
+   "compliance"
+  ],
+  "moments": [
+   "cosmetic-refresh",
+   "self-care-day",
+   "getting-married"
+  ],
+  "hope": "Women who pay for waxing, facials or a gym membership are the ones who buy laser packages. Beauty salons, spas and gyms near you could recommend you.",
+  "partner": "Beauty salons near you — clients wax at the salon for years before they consider laser. Swap recommendations: the salon suggests you, you send clients back for hair, nails and brows.",
+  "skip": false
+ },
+ "coach": {
+  "sells": [
+   "consulting",
+   "staff-training"
+  ],
+  "to": "both",
+  "needs": [
+   "booking-software",
+   "crm-software",
+   "content-pr",
+   "photo-video",
+   "client-referrals",
+   "payments-pos"
+  ],
+  "moments": [
+   "career-change",
+   "starting-a-business"
+  ],
+  "hope": "People changing career see a recruiter or career service before they hire a coach. Those firms are advertising now; ask them to recommend you to candidates who feel stuck.",
+  "partner": "Career services — job seekers register there before they look for a coach. Swap referrals: they send people who need direction, you send clients ready to apply.",
+  "skip": false
+ },
+ "audiologist": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "hearing-devices",
+   "medical-equipment",
+   "patient-referrals",
+   "medical-billing",
+   "booking-software",
+   "customer-financing"
+  ],
+  "moments": [
+   "hearing-or-vision-loss",
+   "retirement",
+   "ageing-parent-care"
+  ],
+  "hope": "People first mention hearing trouble to their family doctor or optician. Family doctors, opticians and retirement villages near you could refer them to you for a hearing test.",
+  "partner": "Family doctors near you — patients mention hearing trouble at a check-up long before they look for a clinic. Ask the practice to refer them to you and send back a report after each test.",
+  "skip": false
+ },
+ "audiology-clinic": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "hearing-devices",
+   "medical-equipment",
+   "patient-referrals",
+   "medical-billing",
+   "booking-software",
+   "customer-financing"
+  ],
+  "moments": [
+   "hearing-or-vision-loss",
+   "retirement",
+   "ageing-parent-care"
+  ],
+  "hope": "People first mention hearing trouble to their family doctor or optician. Family doctors, opticians and retirement villages near you could refer them to you for a hearing test.",
+  "partner": "Family doctors near you — patients mention hearing trouble at a check-up long before they look for a clinic. Ask the practice to refer them to you and send back a report after each test.",
+  "skip": false
+ },
+ "hearing-care-clinic": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "hearing-devices",
+   "medical-equipment",
+   "patient-referrals",
+   "medical-billing",
+   "booking-software",
+   "customer-financing"
+  ],
+  "moments": [
+   "hearing-or-vision-loss",
+   "retirement",
+   "ageing-parent-care"
+  ],
+  "hope": "People first mention hearing trouble to their family doctor or optician. Family doctors, opticians and retirement villages near you could refer them to you for a hearing test.",
+  "partner": "Family doctors near you — patients mention hearing trouble at a check-up long before they look for a clinic. Ask the practice to refer them to you and send back a report after each test.",
+  "skip": false
+ },
+ "hearing-aid-provider": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "hearing-devices",
+   "medical-equipment",
+   "patient-referrals",
+   "medical-billing",
+   "booking-software",
+   "customer-financing"
+  ],
+  "moments": [
+   "hearing-or-vision-loss",
+   "retirement",
+   "ageing-parent-care"
+  ],
+  "hope": "People first mention hearing trouble to their family doctor or optician. Family doctors, opticians and retirement villages near you could refer them to you for a hearing test.",
+  "partner": "Family doctors near you — patients mention hearing trouble at a check-up long before they look for a clinic. Ask the practice to refer them to you and send back a report after each test.",
+  "skip": false
+ },
+ "hearing-aid-retailer": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "hearing-devices",
+   "medical-equipment",
+   "patient-referrals",
+   "medical-billing",
+   "booking-software",
+   "customer-financing"
+  ],
+  "moments": [
+   "hearing-or-vision-loss",
+   "retirement",
+   "ageing-parent-care"
+  ],
+  "hope": "People first mention hearing trouble to their family doctor or optician. Family doctors, opticians and retirement villages near you could refer them to you for a hearing test.",
+  "partner": "Family doctors near you — patients mention hearing trouble at a check-up long before they look for a clinic. Ask the practice to refer them to you and send back a report after each test.",
+  "skip": false
+ },
+ "seafood-restaurants": {
+  "sells": [
+   "catering"
+  ],
+  "to": "both",
+  "needs": [
+   "meat-seafood",
+   "farm-produce",
+   "food-ingredients",
+   "beverages-wholesale",
+   "restaurant-equipment",
+   "refrigeration",
+   "payments-pos",
+   "delivery-courier"
+  ],
+  "moments": [
+   "night-out",
+   "birthday-or-party",
+   "visiting-a-destination",
+   "business-event"
+  ],
+  "hope": "Visitors ask their hotel or tour guide where the good seafood is. Hotels, villa rentals and tour operators near you are advertising now; offer them a set menu to recommend.",
+  "partner": "Hotels and villa rentals near you — guests arrive before they choose where to eat and ask their host. Ask for a place on the list the host hands out, with a welcome dish for their guests.",
+  "skip": false
+ },
+ "short-drama-apps": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "content-licensing",
+   "software-development",
+   "hosting-cloud",
+   "payments-pos",
+   "translation",
+   "influencers",
+   "photo-video"
+  ],
+  "moments": [],
+  "hope": "Viewers who binge short dramas also read serialized fiction and follow book series. Those publishers are advertising to the same audience; trade promotion or license their stories.",
+  "partner": "Serialized fiction publishers — readers finish a story and want to watch something like it. Co-market: adapt their hit titles and promote each other at the end of every episode.",
+  "skip": false
+ },
+ "law-firm": {
+  "sells": [
+   "legal"
+  ],
+  "to": "both",
+  "needs": [
+   "client-referrals",
+   "software",
+   "crm-software",
+   "lead-generation",
+   "accounting",
+   "it-support",
+   "cybersecurity",
+   "customer-support"
+  ],
+  "moments": [
+   "divorce-or-separation",
+   "car-accident",
+   "starting-a-business",
+   "buying-a-home"
+  ],
+  "hope": "People call an accountant, estate agent or financial adviser before they realise they need a lawyer. Those firms near you are advertising now; agree to refer clients to each other.",
+  "partner": "Financial advisory firms near you — clients discuss a divorce, a sale or an inheritance with their adviser first. Refer clients to each other when the matter needs the other's skill.",
+  "skip": false
+ },
+ "household-supplies": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "cleaning-supplies",
+   "home-goods-wholesale",
+   "packaging",
+   "wholesale-distribution",
+   "warehousing-fulfillment",
+   "ecommerce-platform"
+  ],
+  "moments": [
+   "moving-house",
+   "furnishing-a-home",
+   "seasonal-home-upkeep"
+  ],
+  "hope": "People who just moved restock the whole house. Movers, storage firms and apartment communities meet them that week, so offer a welcome pack they can hand out.",
+  "partner": "Moving services — the mover is booked before the first shop for the new place. Co-market: a starter pack or discount code handed over with the mover's boxes.",
+  "skip": false
+ },
+ "entertainment": {
+  "sells": [
+   "live-entertainment",
+   "events-venues"
+  ],
+  "to": "both",
+  "needs": [
+   "ticketing",
+   "live-entertainment",
+   "content-licensing",
+   "security-services",
+   "business-insurance",
+   "beverages-wholesale",
+   "photo-video"
+  ],
+  "moments": [
+   "night-out",
+   "birthday-or-party",
+   "visiting-a-destination",
+   "business-event"
+  ],
+  "hope": "Tourists and party groups ask hotels, restaurants and event planners what to do tonight. Those near you are advertising now; give them tickets or a group rate to offer.",
+  "partner": "Hotels near you — visitors check in before they plan their evenings and ask the front desk. Ask for a place in the hotel's guide and give the desk tickets to sell.",
+  "skip": false
+ },
+ "med-spa": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "medical-equipment",
+   "pharma-supplements",
+   "beauty-wholesale",
+   "booking-software",
+   "customer-financing",
+   "staff-training",
+   "business-insurance",
+   "compliance"
+  ],
+  "moments": [
+   "cosmetic-refresh",
+   "self-care-day",
+   "getting-married",
+   "losing-weight"
+  ],
+  "hope": "Women see a hairdresser, a dentist or a dermatologist long before they try injectables. Beauty salons, cosmetic dentists and dermatology clinics near you could recommend you.",
+  "partner": "Beauty salons near you — clients sit in the salon chair every month and ask about skin there first. Swap recommendations: the salon suggests you for treatments it cannot do, you send clients back for hair and nails.",
+  "skip": false
+ },
+ "medical-aesthetics-clinic": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "medical-equipment",
+   "pharma-supplements",
+   "beauty-wholesale",
+   "booking-software",
+   "customer-financing",
+   "staff-training",
+   "business-insurance",
+   "compliance"
+  ],
+  "moments": [
+   "cosmetic-refresh",
+   "self-care-day",
+   "getting-married",
+   "losing-weight"
+  ],
+  "hope": "Women see a hairdresser, a dentist or a dermatologist long before they try injectables. Beauty salons, cosmetic dentists and dermatology clinics near you could recommend you.",
+  "partner": "Beauty salons near you — clients sit in the salon chair every month and ask about skin there first. Swap recommendations: the salon suggests you for treatments it cannot do, you send clients back for hair and nails.",
+  "skip": false
+ },
+ "trading-education": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "affiliates-partners",
+   "software",
+   "content-pr",
+   "influencers",
+   "payments-pos",
+   "compliance",
+   "crm-software"
+  ],
+  "moments": [
+   "growing-savings"
+  ],
+  "hope": "New traders open a brokerage account or read a finance newsletter before they pay for a course. Brokers and newsletter publishers are advertising to them; propose an affiliate deal.",
+  "partner": "Finance newsletter publishers — people starting to invest subscribe before they pay to learn. Co-market: a sponsored lesson in the newsletter and a subscriber discount on your course.",
+  "skip": false
+ },
+ "forex-trading-education": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "affiliates-partners",
+   "software",
+   "content-pr",
+   "influencers",
+   "payments-pos",
+   "compliance",
+   "crm-software"
+  ],
+  "moments": [
+   "growing-savings"
+  ],
+  "hope": "New traders open a brokerage account or read a finance newsletter before they pay for a course. Brokers and newsletter publishers are advertising to them; propose an affiliate deal.",
+  "partner": "Finance newsletter publishers — people starting to invest subscribe before they pay to learn. Co-market: a sponsored lesson in the newsletter and a subscriber discount on your course.",
+  "skip": false
+ },
+ "yoga-studio": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "booking-software",
+   "fitness-equipment",
+   "commercial-property",
+   "payments-pos",
+   "business-insurance",
+   "staff-training",
+   "cleaning-services"
+  ],
+  "moments": [
+   "getting-fit",
+   "self-care-day",
+   "expecting-a-baby",
+   "injury-recovery"
+  ],
+  "hope": "People with back pain or a baby on the way are told to try yoga. Chiropractors, massage therapists and nutritionists near you could send them to your classes.",
+  "partner": "Chiropractic clinics near you — patients are treated for back pain first and then told to keep moving. Ask the clinic to recommend your beginners' class and offer its patients a free first session.",
+  "skip": false
+ },
+ "art": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "art-craft-supplies",
+   "printing",
+   "packaging",
+   "logistics-shipping",
+   "ecommerce-platform",
+   "photo-video",
+   "events-venues"
+  ],
+  "moments": [
+   "furnishing-a-home",
+   "gift-giving",
+   "creative-hobby"
+  ],
+  "hope": "People furnishing a new home buy art last. Interior designers, furniture stores and estate agents near you meet them first and could show your work.",
+  "partner": "Interior designers near you — clients hire the designer before they choose anything for the walls. Shared event: a private viewing for the designer's clients.",
+  "skip": false
+ },
+ "building": {
+  "sells": [
+   "construction"
+  ],
+  "to": "both",
+  "needs": [
+   "building-materials",
+   "lumber-wood",
+   "metals-steel",
+   "machinery-tools",
+   "equipment-rental",
+   "architecture-engineering",
+   "trades",
+   "business-insurance"
+  ],
+  "moments": [
+   "building-a-home",
+   "renovating-home",
+   "commercial-build"
+  ],
+  "hope": "Anyone planning to build sees an architect and a lender first. Home design firms, estate agents and credit unions near you are advertising now; ask to quote their clients' projects.",
+  "partner": "Home design firms near you — owners agree the drawings before they choose a builder. Swap referrals: designers put you on the tender list, you send owners who arrive without plans.",
+  "skip": false
+ },
+ "storage": {
+  "sells": [
+   "warehousing-fulfillment"
+  ],
+  "to": "both",
+  "needs": [
+   "security-equipment",
+   "facility-maintenance",
+   "software",
+   "business-insurance",
+   "equipment-rental",
+   "payments-pos",
+   "client-referrals"
+  ],
+  "moments": [
+   "moving-house",
+   "selling-a-home",
+   "renovating-home",
+   "losing-a-loved-one"
+  ],
+  "hope": "People moving or clearing a house need storage that same month. Movers, estate agents and renovation contractors near you know first; ask them to recommend your units.",
+  "partner": "Moving services near you — the mover is booked before anyone works out where the extra boxes go. Bundle: one quote covering the move and the first month of storage.",
+  "skip": false
+ },
+ "used-car-dealers": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "vehicles",
+   "auto-parts",
+   "customer-financing",
+   "business-insurance",
+   "crm-software",
+   "lead-generation",
+   "client-referrals"
+  ],
+  "moments": [
+   "buying-a-car",
+   "car-accident"
+  ],
+  "hope": "Drivers whose car was written off or is too costly to fix buy another within weeks. Collision repair shops, garages and auto insurers near you could send them to you.",
+  "partner": "Collision repair shops near you — they tell the driver the car is not worth fixing before anyone else knows. Swap referrals: they send buyers, you send them your pre-sale bodywork.",
+  "skip": false
+ },
+ "used-car-dealership": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "vehicles",
+   "auto-parts",
+   "customer-financing",
+   "business-insurance",
+   "crm-software",
+   "lead-generation",
+   "client-referrals"
+  ],
+  "moments": [
+   "buying-a-car",
+   "car-accident"
+  ],
+  "hope": "Drivers whose car was written off or is too costly to fix buy another within weeks. Collision repair shops, garages and auto insurers near you could send them to you.",
+  "partner": "Collision repair shops near you — they tell the driver the car is not worth fixing before anyone else knows. Swap referrals: they send buyers, you send them your pre-sale bodywork.",
+  "skip": false
+ },
+ "used-cars": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "vehicles",
+   "auto-parts",
+   "customer-financing",
+   "business-insurance",
+   "crm-software",
+   "lead-generation",
+   "client-referrals"
+  ],
+  "moments": [
+   "buying-a-car",
+   "car-accident"
+  ],
+  "hope": "Drivers whose car was written off or is too costly to fix buy another within weeks. Collision repair shops, garages and auto insurers near you could send them to you.",
+  "partner": "Collision repair shops near you — they tell the driver the car is not worth fixing before anyone else knows. Swap referrals: they send buyers, you send them your pre-sale bodywork.",
+  "skip": false
+ },
+ "martial-arts-school": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "booking-software",
+   "sporting-goods-wholesale",
+   "uniforms-workwear",
+   "fitness-equipment",
+   "commercial-property",
+   "business-insurance",
+   "payments-pos"
+  ],
+  "moments": [
+   "kids-activities",
+   "getting-fit",
+   "birthday-or-party",
+   "school-start"
+  ],
+  "hope": "Parents look for an after-school activity when term starts. Schools, tutoring centres and children's clothing shops near you see those families first; offer a free trial class through them.",
+  "partner": "Tutoring centres and schools near you — parents sort school before after-school activities. Shared event: a free class at the school's open day, with a trial pass for every family.",
+  "skip": false
+ },
+ "kids-martial-arts": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "booking-software",
+   "sporting-goods-wholesale",
+   "uniforms-workwear",
+   "fitness-equipment",
+   "commercial-property",
+   "business-insurance",
+   "payments-pos"
+  ],
+  "moments": [
+   "kids-activities",
+   "getting-fit",
+   "birthday-or-party",
+   "school-start"
+  ],
+  "hope": "Parents look for an after-school activity when term starts. Schools, tutoring centres and children's clothing shops near you see those families first; offer a free trial class through them.",
+  "partner": "Tutoring centres and schools near you — parents sort school before after-school activities. Shared event: a free class at the school's open day, with a trial pass for every family.",
+  "skip": false
+ },
+ "serialized-fiction": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "content-licensing",
+   "software-development",
+   "hosting-cloud",
+   "payments-pos",
+   "translation",
+   "influencers"
+  ],
+  "moments": [],
+  "hope": "Readers who finish a serial go looking for the next story. Short drama apps and book series publishers are advertising to them; trade promotion or license titles to each other.",
+  "partner": "Short drama apps — viewers who love a show want the story it came from. Co-market: license your best serials for adaptation and link each episode back to the book.",
+  "skip": false
+ },
+ "resort-hotels": {
+  "sells": [
+   "events-venues",
+   "corporate-travel",
+   "tourism-partners"
+  ],
+  "to": "both",
+  "needs": [
+   "hospitality-supplies",
+   "commercial-laundry",
+   "food-ingredients",
+   "beverages-wholesale",
+   "booking-software",
+   "tourism-partners",
+   "recruitment-staffing",
+   "facility-maintenance"
+  ],
+  "moments": [
+   "planning-a-trip",
+   "honeymoon-or-anniversary",
+   "getting-married",
+   "visiting-a-destination"
+  ],
+  "hope": "Couples and families settle the destination with a travel agent or wedding planner before they pick a resort. Those are advertising now; offer them a rate to sell.",
+  "partner": "Wedding planners — couples choose a planner before a destination resort. Co-market: a wedding package the planner can sell, with a site visit for the planner at your cost.",
+  "skip": false
+ },
+ "beachfront-resorts": {
+  "sells": [
+   "events-venues",
+   "corporate-travel",
+   "tourism-partners"
+  ],
+  "to": "both",
+  "needs": [
+   "hospitality-supplies",
+   "commercial-laundry",
+   "food-ingredients",
+   "beverages-wholesale",
+   "booking-software",
+   "tourism-partners",
+   "recruitment-staffing",
+   "facility-maintenance"
+  ],
+  "moments": [
+   "planning-a-trip",
+   "honeymoon-or-anniversary",
+   "getting-married",
+   "visiting-a-destination"
+  ],
+  "hope": "Couples and families settle the destination with a travel agent or wedding planner before they pick a resort. Those are advertising now; offer them a rate to sell.",
+  "partner": "Wedding planners — couples choose a planner before a destination resort. Co-market: a wedding package the planner can sell, with a site visit for the planner at your cost.",
+  "skip": false
+ },
+ "photographer": {
+  "sells": [
+   "photo-video",
+   "wedding-vendors"
+  ],
+  "to": "both",
+  "needs": [
+   "wedding-vendors",
+   "client-referrals",
+   "printing",
+   "software",
+   "booking-software",
+   "computers-devices",
+   "business-insurance"
+  ],
+  "moments": [
+   "getting-married",
+   "getting-engaged",
+   "expecting-a-baby",
+   "raising-young-kids"
+  ],
+  "hope": "Couples book the venue first and ask it who to hire. Wedding venues, planners and bridal boutiques near you are advertising to them; ask to join their supplier list.",
+  "partner": "Wedding venues near you — couples book the venue first and ask it who to hire. Ask for a place on its recommended-suppliers list and offer the venue free photos of its rooms.",
+  "skip": false
+ },
+ "photography-services": {
+  "sells": [
+   "photo-video",
+   "wedding-vendors"
+  ],
+  "to": "both",
+  "needs": [
+   "wedding-vendors",
+   "client-referrals",
+   "printing",
+   "software",
+   "booking-software",
+   "computers-devices",
+   "business-insurance"
+  ],
+  "moments": [
+   "getting-married",
+   "getting-engaged",
+   "expecting-a-baby",
+   "raising-young-kids"
+  ],
+  "hope": "Couples book the venue first and ask it who to hire. Wedding venues, planners and bridal boutiques near you are advertising to them; ask to join their supplier list.",
+  "partner": "Wedding venues near you — couples book the venue first and ask it who to hire. Ask for a place on its recommended-suppliers list and offer the venue free photos of its rooms.",
+  "skip": false
+ },
+ "photography-studios": {
+  "sells": [
+   "photo-video",
+   "wedding-vendors"
+  ],
+  "to": "both",
+  "needs": [
+   "wedding-vendors",
+   "client-referrals",
+   "printing",
+   "software",
+   "booking-software",
+   "computers-devices",
+   "business-insurance"
+  ],
+  "moments": [
+   "getting-married",
+   "getting-engaged",
+   "expecting-a-baby",
+   "raising-young-kids"
+  ],
+  "hope": "Couples book the venue first and ask it who to hire. Wedding venues, planners and bridal boutiques near you are advertising to them; ask to join their supplier list.",
+  "partner": "Wedding venues near you — couples book the venue first and ask it who to hire. Ask for a place on its recommended-suppliers list and offer the venue free photos of its rooms.",
+  "skip": false
+ },
+ "credit-union": {
+  "sells": [
+   "banking",
+   "business-finance",
+   "mortgage-lending",
+   "customer-financing"
+  ],
+  "to": "both",
+  "needs": [
+   "software",
+   "cybersecurity",
+   "compliance",
+   "crm-software",
+   "payments-pos",
+   "it-support",
+   "client-referrals"
+  ],
+  "moments": [
+   "buying-a-car",
+   "buying-a-home",
+   "money-trouble",
+   "growing-savings"
+  ],
+  "hope": "Car and home buyers choose the car or house before the loan. Used car dealers, estate agents and home builders near you are advertising to them; offer finance there.",
+  "partner": "Used car dealers near you — buyers pick the car on the forecourt and need finance that day. Ask to be the lender on the dealer's desk and send your members to its stock.",
+  "skip": false
+ },
+ "locksmith": {
+  "sells": [
+   "security-equipment",
+   "facility-maintenance"
+  ],
+  "to": "both",
+  "needs": [
+   "security-equipment",
+   "machinery-tools",
+   "fleet-services",
+   "booking-software",
+   "customer-support",
+   "business-insurance"
+  ],
+  "moments": [
+   "moving-house",
+   "buying-a-home",
+   "renting-an-apartment",
+   "securing-a-business"
+  ],
+  "hope": "Every home that changes hands needs new locks. Estate agents, apartment communities and movers near you know the move-in dates, so ask to be the locksmith they call.",
+  "partner": "Moving services near you — the mover knows the move-in date before the locks are changed. Swap referrals: the mover hands out your card, you recommend the mover to people between homes.",
+  "skip": false
+ },
+ "health-center": {
+  "sells": [
+   "patient-referrals"
+  ],
+  "to": "consumers",
+  "needs": [
+   "medical-equipment",
+   "pharma-supplements",
+   "lab-testing",
+   "medical-billing",
+   "booking-software",
+   "recruitment-staffing",
+   "patient-referrals"
+  ],
+  "moments": [
+   "surgery-or-serious-illness",
+   "injury-recovery",
+   "mental-health-support",
+   "losing-weight"
+  ],
+  "hope": "Pharmacies, physiotherapists and counselling practices near you see people who have no regular doctor. They are advertising now; ask them to refer those patients to you.",
+  "partner": "Pharmacies near you — people ask the pharmacist about a symptom before they book a doctor. Ask the pharmacy to recommend your practice and send your prescriptions their way.",
+  "skip": false
+ },
+ "family-doctor": {
+  "sells": [
+   "patient-referrals"
+  ],
+  "to": "consumers",
+  "needs": [
+   "medical-equipment",
+   "pharma-supplements",
+   "lab-testing",
+   "medical-billing",
+   "booking-software",
+   "recruitment-staffing",
+   "patient-referrals"
+  ],
+  "moments": [
+   "surgery-or-serious-illness",
+   "injury-recovery",
+   "mental-health-support",
+   "losing-weight"
+  ],
+  "hope": "Pharmacies, physiotherapists and counselling practices near you see people who have no regular doctor. They are advertising now; ask them to refer those patients to you.",
+  "partner": "Pharmacies near you — people ask the pharmacist about a symptom before they book a doctor. Ask the pharmacy to recommend your practice and send your prescriptions their way.",
+  "skip": false
+ },
+ "animals-and-pets": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "pet-supplies-wholesale",
+   "veterinary-supplies",
+   "wholesale-distribution",
+   "ecommerce-platform",
+   "packaging",
+   "logistics-shipping"
+  ],
+  "moments": [
+   "new-pet"
+  ],
+  "hope": "New pet owners visit a vet and a groomer in their first month. Vets, pet groomers and dog trainers near you could send them to you for everything else.",
+  "partner": "Pet grooming businesses near you — a new dog gets its first groom within weeks. Shared event: a puppy day at your shop with the groomer on site.",
+  "skip": false
+ },
+ "athlete": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [],
+  "moments": [],
+  "hope": "",
+  "partner": "",
+  "skip": true
+ },
+ "graduate-degrees": {
+  "sells": [
+   "staff-training"
+  ],
+  "to": "both",
+  "needs": [
+   "student-referrals",
+   "lead-generation",
+   "crm-software",
+   "books-learning-materials",
+   "software",
+   "customer-financing"
+  ],
+  "moments": [
+   "going-to-university",
+   "career-change",
+   "moving-abroad"
+  ],
+  "hope": "Applicants ask school counsellors, education agents and test-prep tutors where to apply. Those are advertising for the same students, so ask them to recommend your programmes.",
+  "partner": "Student housing providers — applicants look for a room as soon as they have an offer. Co-market: put their housing in your offer pack and your open days in their emails.",
+  "skip": false
+ },
+ "online-graduate-degrees": {
+  "sells": [
+   "staff-training"
+  ],
+  "to": "both",
+  "needs": [
+   "student-referrals",
+   "lead-generation",
+   "crm-software",
+   "books-learning-materials",
+   "software",
+   "customer-financing"
+  ],
+  "moments": [
+   "going-to-university",
+   "career-change",
+   "moving-abroad"
+  ],
+  "hope": "Applicants ask school counsellors, education agents and test-prep tutors where to apply. Those are advertising for the same students, so ask them to recommend your programmes.",
+  "partner": "Student housing providers — applicants look for a room as soon as they have an offer. Co-market: put their housing in your offer pack and your open days in their emails.",
+  "skip": false
+ },
+ "university-degree-programs": {
+  "sells": [
+   "staff-training"
+  ],
+  "to": "both",
+  "needs": [
+   "student-referrals",
+   "lead-generation",
+   "crm-software",
+   "books-learning-materials",
+   "software",
+   "customer-financing"
+  ],
+  "moments": [
+   "going-to-university",
+   "career-change",
+   "moving-abroad"
+  ],
+  "hope": "Applicants ask school counsellors, education agents and test-prep tutors where to apply. Those are advertising for the same students, so ask them to recommend your programmes.",
+  "partner": "Student housing providers — applicants look for a room as soon as they have an offer. Co-market: put their housing in your offer pack and your open days in their emails.",
+  "skip": false
+ },
+ "public-universities": {
+  "sells": [
+   "staff-training"
+  ],
+  "to": "both",
+  "needs": [
+   "student-referrals",
+   "lead-generation",
+   "crm-software",
+   "books-learning-materials",
+   "software",
+   "customer-financing"
+  ],
+  "moments": [
+   "going-to-university",
+   "career-change",
+   "moving-abroad"
+  ],
+  "hope": "Applicants ask school counsellors, education agents and test-prep tutors where to apply. Those are advertising for the same students, so ask them to recommend your programmes.",
+  "partner": "Student housing providers — applicants look for a room as soon as they have an offer. Co-market: put their housing in your offer pack and your open days in their emails.",
+  "skip": false
+ },
+ "patio-garden": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "furniture-fixtures",
+   "plants-flowers",
+   "home-goods-wholesale",
+   "farm-supplies",
+   "logistics-shipping",
+   "ecommerce-platform"
+  ],
+  "moments": [
+   "outdoor-living",
+   "seasonal-home-upkeep",
+   "furnishing-a-home"
+  ],
+  "hope": "Homeowners redo the garden with a landscaper, then buy the furniture and plants. Landscapers and landscape designers near you could send those customers to you.",
+  "partner": "Landscape designers near you — the design is agreed before any furniture is chosen. Shared event: a design clinic at your showroom, with your pieces in the designer's plans.",
+  "skip": false
+ },
+ "music": {
+  "sells": [
+   "live-entertainment",
+   "content-licensing"
+  ],
+  "to": "both",
+  "needs": [
+   "musical-instruments-wholesale",
+   "events-venues",
+   "ticketing",
+   "photo-video",
+   "content-pr",
+   "influencers",
+   "content-licensing"
+  ],
+  "moments": [
+   "releasing-creative-work",
+   "night-out",
+   "getting-married",
+   "birthday-or-party"
+  ],
+  "hope": "Wedding venues, hotel restaurants and event planners near you are advertising for bookings, and every booking needs music. Offer them a set they can sell with the room.",
+  "partner": "Wedding photographers near you — couples book the photographer before the band. Swap referrals: each recommends the other, and you share clips from weddings you both worked.",
+  "skip": false
+ },
+ "antiques": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "logistics-shipping",
+   "ecommerce-platform",
+   "business-insurance",
+   "photo-video",
+   "warehousing-fulfillment",
+   "client-referrals"
+  ],
+  "moments": [
+   "furnishing-a-home",
+   "losing-a-loved-one",
+   "gift-giving"
+  ],
+  "hope": "People furnishing a period home hire an interior designer first. Interior designers and estate agents near you could bring those buyers to your showroom.",
+  "partner": "Interior designers near you — clients hire the designer before they shop for pieces. Shared event: a private viewing for the designer's clients, with first refusal on new stock.",
+  "skip": false
+ },
+ "men-s-clothing": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "apparel-wholesale",
+   "textiles-fabric",
+   "contract-manufacturing",
+   "ecommerce-platform",
+   "logistics-shipping",
+   "packaging",
+   "payments-pos"
+  ],
+  "moments": [
+   "special-occasion-look",
+   "getting-married",
+   "gift-giving",
+   "career-change"
+  ],
+  "hope": "Grooms and wedding guests need a suit once the date is set. Wedding venues, bridal boutiques and photographers know the dates first, so swap referrals with them.",
+  "partner": "Bridal boutiques — the bride chooses her dress before the groom thinks about a suit. Swap referrals: the boutique hands out your groom's offer, you send couples back to it.",
+  "skip": false
+ },
+ "pharmacy": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "pharma-supplements",
+   "medical-equipment",
+   "wholesale-distribution",
+   "software",
+   "payments-pos",
+   "delivery-courier",
+   "patient-referrals",
+   "compliance"
+  ],
+  "moments": [
+   "surgery-or-serious-illness",
+   "ageing-parent-care",
+   "expecting-a-baby",
+   "losing-weight"
+  ],
+  "hope": "Patients leave a family doctor, a dermatology clinic or a hearing clinic with a prescription in hand. Practices near you are advertising for more patients; offer theirs home delivery.",
+  "partner": "Family doctors near you — the patient sees the doctor minutes before they need a pharmacy. Ask the practice to recommend you and offer its patients same-day delivery.",
+  "skip": false
+ },
+ "home-inspection-service": {
+  "sells": [
+   "real-estate-services"
+  ],
+  "to": "both",
+  "needs": [
+   "client-referrals",
+   "booking-software",
+   "software",
+   "business-insurance",
+   "machinery-tools",
+   "compliance"
+  ],
+  "moments": [
+   "buying-a-home",
+   "selling-a-home",
+   "property-investing"
+  ],
+  "hope": "Home buyers hire the inspector their agent or lender names. Estate agents and credit unions near you are advertising for buyers, so ask to be on their list.",
+  "partner": "Estate agents near you — the buyer has an agent before an offer is made and asks who should inspect. Ask for a place on the agent's list and promise reports within a day.",
+  "skip": false
+ },
+ "bags-luggage": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "textiles-fabric",
+   "contract-manufacturing",
+   "ecommerce-platform",
+   "logistics-shipping",
+   "packaging",
+   "warehousing-fulfillment",
+   "influencers"
+  ],
+  "moments": [
+   "planning-a-trip",
+   "gift-giving",
+   "going-to-university"
+  ],
+  "hope": "Travellers book the trip, then buy the bag. Resorts, villa rentals and car rental companies are advertising to them now; offer their customers a discount code.",
+  "partner": "Villa rentals and resorts — the stay is booked weeks before anyone packs. Co-market: your discount in the booking confirmation, a stay giveaway to your customers.",
+  "skip": false
+ },
+ "seafood": {
+  "sells": [
+   "meat-seafood"
+  ],
+  "to": "businesses",
+  "needs": [
+   "refrigeration",
+   "packaging",
+   "trucking-freight",
+   "logistics-shipping",
+   "import-export",
+   "compliance",
+   "warehousing-fulfillment"
+  ],
+  "moments": [],
+  "hope": "Seafood restaurants, buffets and hotel kitchens near you are advertising for more diners, and fuller tables need more fish. Offer them a trade account and a delivery day.",
+  "partner": "Restaurant equipment and refrigeration dealers near you — a kitchen fits its cold room before it chooses a fish supplier. Swap referrals on every new restaurant opening.",
+  "skip": false
+ },
+ "skincare-brand": {
+  "sells": [
+   "beauty-wholesale"
+  ],
+  "to": "both",
+  "needs": [
+   "contract-manufacturing",
+   "chemicals",
+   "packaging",
+   "lab-testing",
+   "warehousing-fulfillment",
+   "ecommerce-platform",
+   "influencers",
+   "compliance"
+  ],
+  "moments": [
+   "cosmetic-refresh",
+   "self-care-day",
+   "gift-giving"
+  ],
+  "hope": "Spas, salons and aesthetic clinics are advertising to the women who buy your products. Get stocked on their shelves, or have them recommend you after every treatment.",
+  "partner": "Makeup artists and makeup classes — women learn their routine from them before they choose products. Co-market: your products in their kits and lessons, their bookings in your emails.",
+  "skip": false
+ },
+ "skincare-products": {
+  "sells": [
+   "beauty-wholesale"
+  ],
+  "to": "both",
+  "needs": [
+   "contract-manufacturing",
+   "chemicals",
+   "packaging",
+   "lab-testing",
+   "warehousing-fulfillment",
+   "ecommerce-platform",
+   "influencers",
+   "compliance"
+  ],
+  "moments": [
+   "cosmetic-refresh",
+   "self-care-day",
+   "gift-giving"
+  ],
+  "hope": "Spas, salons and aesthetic clinics are advertising to the women who buy your products. Get stocked on their shelves, or have them recommend you after every treatment.",
+  "partner": "Makeup artists and makeup classes — women learn their routine from them before they choose products. Co-market: your products in their kits and lessons, their bookings in your emails.",
+  "skip": false
+ },
+ "home-decor-retailer": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "home-goods-wholesale",
+   "furniture-fixtures",
+   "wholesale-distribution",
+   "ecommerce-platform",
+   "logistics-shipping",
+   "packaging"
+  ],
+  "moments": [
+   "furnishing-a-home",
+   "moving-house",
+   "gift-giving",
+   "renovating-home"
+  ],
+  "hope": "People decorate right after they move or renovate. Estate agents, interior designers and house painters near you meet them first and could send them to your shop.",
+  "partner": "House painting contractors near you — the walls are painted before anything is hung. Swap referrals: the painter leaves your voucher, you recommend the painter to shoppers planning a refresh.",
+  "skip": false
+ },
+ "plant-nurseries": {
+  "sells": [
+   "plants-flowers"
+  ],
+  "to": "both",
+  "needs": [
+   "farm-supplies",
+   "packaging",
+   "machinery-tools",
+   "fleet-services",
+   "trucking-freight",
+   "payments-pos"
+  ],
+  "moments": [
+   "outdoor-living",
+   "seasonal-home-upkeep"
+  ],
+  "hope": "Landscapers and landscape designers near you are advertising for new jobs, and every job needs plants. Offer them a trade account before they order elsewhere.",
+  "partner": "Landscape designers near you — homeowners agree a planting plan before buying a single plant. Shared event: a design weekend at your nursery, with the designer on site.",
+  "skip": false
+ },
+ "community-colleges": {
+  "sells": [
+   "staff-training"
+  ],
+  "to": "both",
+  "needs": [
+   "student-referrals",
+   "books-learning-materials",
+   "software",
+   "computers-devices",
+   "recruitment-staffing",
+   "customer-financing"
+  ],
+  "moments": [
+   "career-change",
+   "going-to-university"
+  ],
+  "hope": "School leavers and career changers ask career services and recruiters what to study. Those near you are advertising now; ask them to send learners to your courses.",
+  "partner": "Career services near you — job seekers ask an adviser what to study before they enrol. Ask for a place on the course list the adviser hands out.",
+  "skip": false
+ },
+ "hvac-services": {
+  "sells": [
+   "trades",
+   "facility-maintenance"
+  ],
+  "to": "both",
+  "needs": [
+   "hvac-appliances",
+   "electrical-supplies",
+   "machinery-tools",
+   "fleet-services",
+   "booking-software",
+   "customer-financing",
+   "uniforms-workwear",
+   "client-referrals"
+  ],
+  "moments": [
+   "cutting-energy-bills",
+   "seasonal-home-upkeep",
+   "renovating-home",
+   "buying-a-home"
+  ],
+  "hope": "Homeowners call a home inspector, a solar installer or a duct cleaner before they replace the heating. Those firms near you could pass you the job.",
+  "partner": "Home inspection services near you — the inspector flags an ageing system before the sale closes. Swap referrals: the inspector names you in the report, you send owners who need a pre-sale check.",
+  "skip": false
+ },
+ "sportswear": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "textiles-fabric",
+   "contract-manufacturing",
+   "apparel-wholesale",
+   "ecommerce-platform",
+   "logistics-shipping",
+   "influencers",
+   "packaging"
+  ],
+  "moments": [
+   "getting-fit",
+   "losing-weight",
+   "kids-activities",
+   "gift-giving"
+  ],
+  "hope": "People who just joined a yoga studio or a martial arts school buy new kit that month. Studios and fitness apps are advertising to them; offer their members a discount.",
+  "partner": "Fitness apps — people download a plan before they buy kit for it. Co-market: your discount inside the app, the app's free trial with every order.",
+  "skip": false
+ },
+ "appliance-retailer": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "hvac-appliances",
+   "wholesale-distribution",
+   "customer-financing",
+   "delivery-courier",
+   "warehousing-fulfillment",
+   "payments-pos",
+   "trades"
+  ],
+  "moments": [
+   "renovating-home",
+   "moving-house",
+   "buying-a-home",
+   "furnishing-a-home"
+  ],
+  "hope": "People fitting a new kitchen choose the builder before the appliances. Home builders, home designers and estate agents near you could send their buyers to your showroom.",
+  "partner": "Home builders near you — buyers sign for the house before they choose appliances. Ask for a place on the builder's supplier list and offer its buyers a package price.",
+  "skip": false
+ },
+ "mobile-apps": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [],
+  "moments": [],
+  "hope": "",
+  "partner": "",
+  "skip": true
+ },
+ "lead-generation-agency": {
+  "sells": [
+   "lead-generation",
+   "paid-ads",
+   "marketing"
+  ],
+  "to": "businesses",
+  "needs": [
+   "crm-software",
+   "software",
+   "ai-automation",
+   "customer-support",
+   "telecom-internet",
+   "compliance",
+   "client-referrals"
+  ],
+  "moments": [
+   "winning-more-customers",
+   "launching-a-product"
+  ],
+  "hope": "Roofers, solar installers and law firms are paying for ads because they want more enquiries. Offer them booked calls at a set price and ask for a trial.",
+  "partner": "Marketing agencies — a business hires an agency for its brand before it buys enquiries. Swap referrals: agencies send clients who need volume, you send clients who need a brand.",
+  "skip": false
+ },
+ "car-rental-company": {
+  "sells": [
+   "equipment-rental",
+   "corporate-travel",
+   "fleet-services"
+  ],
+  "to": "both",
+  "needs": [
+   "vehicles",
+   "fleet-services",
+   "business-insurance",
+   "booking-software",
+   "auto-parts",
+   "tourism-partners",
+   "fuel-energy"
+  ],
+  "moments": [
+   "planning-a-trip",
+   "visiting-a-destination",
+   "car-accident",
+   "moving-house"
+  ],
+  "hope": "Travellers book the hotel before the car, and drivers after a crash need one while theirs is fixed. Hotels and collision repair shops near you could send both.",
+  "partner": "Collision repair shops near you — the driver drops the car at the shop and needs another that hour. Ask to be the rental the shop offers and deliver cars to its door.",
+  "skip": false
+ },
+ "laser-eye-surgeon": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "medical-equipment",
+   "optical-supplies",
+   "patient-referrals",
+   "customer-financing",
+   "medical-billing",
+   "booking-software",
+   "business-insurance"
+  ],
+  "moments": [
+   "hearing-or-vision-loss",
+   "cosmetic-refresh"
+  ],
+  "hope": "People tired of glasses talk to their optician first. Opticians and eyewear shops near you are advertising to them; ask them to refer suitable patients and share the aftercare.",
+  "partner": "Eyewear shops and opticians near you — patients have their eyes tested there for years before considering surgery. Ask them to refer suitable patients and send each one back for follow-up checks.",
+  "skip": false
+ },
+ "bankruptcy-law-firm": {
+  "sells": [
+   "legal"
+  ],
+  "to": "both",
+  "needs": [
+   "client-referrals",
+   "lead-generation",
+   "software",
+   "crm-software",
+   "customer-support",
+   "accounting"
+  ],
+  "moments": [
+   "money-trouble",
+   "divorce-or-separation"
+  ],
+  "hope": "People in debt talk to a tax preparer, a credit union or a divorce lawyer before a bankruptcy lawyer. Those firms near you could refer the ones they cannot help.",
+  "partner": "Tax preparation services near you — people learn how bad the debt is when the return is done. Refer clients to each other: they send people who cannot pay, you send clients who need back taxes filed.",
+  "skip": false
+ },
+ "fertility-doctor": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "medical-equipment",
+   "lab-supplies",
+   "lab-testing",
+   "pharma-supplements",
+   "patient-referrals",
+   "customer-financing",
+   "medical-billing"
+  ],
+  "moments": [
+   "trying-for-a-baby"
+  ],
+  "hope": "Couples trying for a baby see a family doctor first, and some go straight to an egg donation agency. Those are advertising now; ask them to refer patients to you.",
+  "partner": "Family doctors near you — couples raise trouble conceiving with their own doctor first. Ask the practice to refer them early and send back a clear report after each cycle.",
+  "skip": false
+ },
+ "nutritionist": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "patient-referrals",
+   "booking-software",
+   "pharma-supplements",
+   "lab-testing",
+   "software",
+   "client-referrals"
+  ],
+  "moments": [
+   "losing-weight",
+   "getting-fit",
+   "expecting-a-baby",
+   "surgery-or-serious-illness"
+  ],
+  "hope": "People who join a gym to lose weight want an eating plan that week. Yoga studios, martial arts schools and family doctors near you could send them to you.",
+  "partner": "Yoga studios near you — people sign up to get fit and ask about food in the same week. Bundle a first consultation with new memberships.",
+  "skip": false
+ },
+ "air-duct-cleaning-service": {
+  "sells": [
+   "facility-maintenance",
+   "cleaning-services"
+  ],
+  "to": "both",
+  "needs": [
+   "machinery-tools",
+   "fleet-services",
+   "booking-software",
+   "cleaning-supplies",
+   "business-insurance",
+   "client-referrals"
+  ],
+  "moments": [
+   "seasonal-home-upkeep",
+   "buying-a-home",
+   "renovating-home"
+  ],
+  "hope": "Homeowners hear their ducts are dirty from the HVAC technician or the home inspector. Those firms near you are advertising now; agree to pass each other jobs.",
+  "partner": "HVAC services near you — the technician opens the system and sees the dust before the owner does. Swap referrals: they send duct jobs, you send systems that need repair.",
+  "skip": false
+ },
+ "eyewear": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "optical-supplies",
+   "contract-manufacturing",
+   "ecommerce-platform",
+   "logistics-shipping",
+   "packaging",
+   "influencers",
+   "payments-pos"
+  ],
+  "moments": [
+   "hearing-or-vision-loss",
+   "gift-giving"
+  ],
+  "hope": "People get a prescription from an eye clinic, then shop for frames. Laser eye surgeons and hearing clinics see the same ageing patients; ask them to recommend your frames.",
+  "partner": "Hearing care clinics — people whose hearing is fading often need new glasses that year. Co-market: a shared check-up offer, each recommending the other to patients over sixty.",
+  "skip": false
+ },
+ "newsletter-publisher": {
+  "sells": [
+   "media-sponsorship",
+   "content-pr"
+  ],
+  "to": "both",
+  "needs": [
+   "crm-software",
+   "hosting-cloud",
+   "affiliates-partners",
+   "content-licensing",
+   "ai-automation",
+   "payments-pos"
+  ],
+  "moments": [],
+  "hope": "Software firms, course makers and financial advisers are advertising to the people who read you. Offer them a sponsored slot while they are spending to reach those readers.",
+  "partner": "Podcasts — the same audience reads and listens, and sponsors buy each separately. Co-market: sell one sponsorship across both and promote each other's sign-up.",
+  "skip": false
+ },
+ "home-builder": {
+  "sells": [
+   "construction"
+  ],
+  "to": "both",
+  "needs": [
+   "building-materials",
+   "lumber-wood",
+   "trades",
+   "architecture-engineering",
+   "machinery-tools",
+   "mortgage-lending",
+   "real-estate-services",
+   "business-insurance"
+  ],
+  "moments": [
+   "building-a-home",
+   "buying-a-home",
+   "property-investing"
+  ],
+  "hope": "Families who want a new home see a lender and an estate agent first. Credit unions and estate agents near you are advertising for buyers; ask them to show yours.",
+  "partner": "Estate agents near you — buyers tour existing homes with an agent before they consider building. Swap referrals: agents show your plots, you send buyers who must sell first.",
+  "skip": false
+ },
+ "toys": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "toys-baby-wholesale",
+   "wholesale-distribution",
+   "packaging",
+   "ecommerce-platform",
+   "logistics-shipping",
+   "warehousing-fulfillment"
+  ],
+  "moments": [
+   "gift-giving",
+   "birthday-or-party",
+   "raising-young-kids",
+   "expecting-a-baby"
+  ],
+  "hope": "Parents buy toys around birthdays, new babies and school terms. Children's clothing shops, family photographers and kids' martial arts schools are advertising to them; share an offer.",
+  "partner": "Children's clothing businesses — parents shop for clothes and toys in the same trip. Co-market: a shared gift guide and a discount for buying from both.",
+  "skip": false
+ },
+ "concrete-leveling-and-repair-contractor": {
+  "sells": [
+   "trades",
+   "construction"
+  ],
+  "to": "both",
+  "needs": [
+   "building-materials",
+   "machinery-tools",
+   "chemicals",
+   "fleet-services",
+   "equipment-rental",
+   "booking-software",
+   "client-referrals"
+  ],
+  "moments": [
+   "selling-a-home",
+   "buying-a-home",
+   "renovating-home",
+   "outdoor-living"
+  ],
+  "hope": "Sunken driveways get flagged by home inspectors and estate agents before a sale. Those near you are advertising now; ask them to name you when a slab needs lifting.",
+  "partner": "Home inspection services near you — the inspector reports the sunken slab before the sale closes. Ask to be named beside the finding and offer a fixed-price quote within a day.",
+  "skip": false
+ },
+ "luxury-apartments": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "property-management",
+   "facility-maintenance",
+   "cleaning-services",
+   "landscaping",
+   "security-services",
+   "furniture-fixtures",
+   "software",
+   "client-referrals"
+  ],
+  "moments": [
+   "renting-an-apartment",
+   "moving-house",
+   "divorce-or-separation"
+  ],
+  "hope": "Renters new to town talk to a relocation agent, a mover or an employer's recruiter first. Those near you are advertising now; ask them to send newcomers to view.",
+  "partner": "Moving companies near you — renters call a mover while they are still choosing where to live. Swap referrals: movers suggest your building, you hand new tenants the mover's card.",
+  "skip": false
+ },
+ "apartment-rental-community": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "property-management",
+   "facility-maintenance",
+   "cleaning-services",
+   "landscaping",
+   "security-services",
+   "furniture-fixtures",
+   "software",
+   "client-referrals"
+  ],
+  "moments": [
+   "renting-an-apartment",
+   "moving-house",
+   "divorce-or-separation"
+  ],
+  "hope": "Renters new to town talk to a relocation agent, a mover or an employer's recruiter first. Those near you are advertising now; ask them to send newcomers to view.",
+  "partner": "Moving companies near you — renters call a mover while they are still choosing where to live. Swap referrals: movers suggest your building, you hand new tenants the mover's card.",
+  "skip": false
+ },
+ "retirement-villages": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "food-ingredients",
+   "recruitment-staffing",
+   "facility-maintenance",
+   "medical-equipment",
+   "commercial-laundry",
+   "landscaping",
+   "patient-referrals",
+   "client-referrals"
+  ],
+  "moments": [
+   "retirement",
+   "ageing-parent-care",
+   "selling-a-home"
+  ],
+  "hope": "Families see a financial adviser, an estate agent or a hospital discharge team before choosing a village. Those near you could put you on the list they hand out.",
+  "partner": "Financial advisory firms near you — families work out what they can afford with an adviser before they visit. Ask for a place on the adviser's list and host a lunch for its clients.",
+  "skip": false
+ },
+ "art-prints": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "printing",
+   "art-craft-supplies",
+   "packaging",
+   "ecommerce-platform",
+   "logistics-shipping",
+   "content-licensing"
+  ],
+  "moments": [
+   "furnishing-a-home",
+   "gift-giving"
+  ],
+  "hope": "People hang art after the furniture arrives. Furniture brands, home decor retailers and interior designers are advertising to them now; offer a bundle or a shared giveaway.",
+  "partner": "Home decor retailers — shoppers choose cushions and lamps before they choose what goes on the wall. Co-market: a shared room guide and a giveaway to both lists.",
+  "skip": false
+ },
+ "community-bank": {
+  "sells": [
+   "banking",
+   "business-finance",
+   "mortgage-lending",
+   "payments-pos"
+  ],
+  "to": "both",
+  "needs": [
+   "software",
+   "cybersecurity",
+   "compliance",
+   "crm-software",
+   "it-support",
+   "client-referrals"
+  ],
+  "moments": [
+   "buying-a-home",
+   "starting-a-business",
+   "opening-premises",
+   "growing-savings"
+  ],
+  "hope": "Business owners ask their bookkeeper and lawyer where to bank, and home buyers ask their agent. Those firms near you are advertising now; swap referrals with them.",
+  "partner": "Bookkeeping services near you — a new business hires a bookkeeper before it needs a loan. Swap referrals: they send owners who need finance, you send owners whose books need work.",
+  "skip": false
+ },
+ "gutter-contractor": {
+  "sells": [
+   "trades"
+  ],
+  "to": "both",
+  "needs": [
+   "building-materials",
+   "metals-steel",
+   "machinery-tools",
+   "fleet-services",
+   "booking-software",
+   "business-insurance",
+   "client-referrals"
+  ],
+  "moments": [
+   "storm-or-roof-damage",
+   "seasonal-home-upkeep",
+   "selling-a-home"
+  ],
+  "hope": "Homeowners call a roofer first, and roofers and home inspectors both spot failing gutters. Those near you are advertising now; ask them to hand you the gutter jobs.",
+  "partner": "Roofing and siding contractors near you — the roofer is on the ladder before anyone looks at the gutters. Swap referrals: they pass gutter work, you report roofs that need attention.",
+  "skip": false
+ },
+ "podcast": {
+  "sells": [
+   "media-sponsorship"
+  ],
+  "to": "businesses",
+  "needs": [
+   "hosting-cloud",
+   "photo-video",
+   "content-licensing",
+   "affiliates-partners",
+   "software"
+  ],
+  "moments": [],
+  "hope": "Brands that advertise to your listeners already have a budget for reaching them. Offer software firms, supplement brands and course makers a host-read slot.",
+  "partner": "Newsletter publishers — the same audience listens and reads, and sponsors buy each separately. Co-market: sell one sponsorship across both and swap guest spots.",
+  "skip": false
+ },
+ "theme-park": {
+  "sells": [
+   "events-venues",
+   "tourism-partners"
+  ],
+  "to": "both",
+  "needs": [
+   "food-ingredients",
+   "beverages-wholesale",
+   "ticketing",
+   "facility-maintenance",
+   "recruitment-staffing",
+   "security-services",
+   "tourism-partners",
+   "business-insurance"
+  ],
+  "moments": [
+   "visiting-a-destination",
+   "planning-a-trip",
+   "birthday-or-party",
+   "kids-activities"
+  ],
+  "hope": "Families book the hotel before they plan the days out. Resort hotels, holiday villas and car rental companies near you are advertising to them; give them tickets to sell.",
+  "partner": "Resort hotels near you — families book the room first and ask the hotel what to do. Bundle: a room-and-ticket package the hotel sells at one price.",
+  "skip": false
+ },
+ "cybersecurity-consulting": {
+  "sells": [
+   "cybersecurity",
+   "compliance",
+   "it-support"
+  ],
+  "to": "businesses",
+  "needs": [
+   "software",
+   "recruitment-staffing",
+   "staff-training",
+   "business-insurance",
+   "lead-generation",
+   "client-referrals"
+  ],
+  "moments": [
+   "securing-a-business",
+   "office-move"
+  ],
+  "hope": "Law firms, clinics and credit unions are advertising for clients whose data they must protect, and one breach costs them that trust. Offer them an assessment.",
+  "partner": "Accounting software firms and bookkeepers — a business hands over its financial data before it thinks about protecting it. Swap referrals whenever a client asks if its data is safe.",
+  "skip": false
+ },
+ "hotel-restaurants": {
+  "sells": [
+   "catering",
+   "events-venues"
+  ],
+  "to": "both",
+  "needs": [
+   "meat-seafood",
+   "farm-produce",
+   "food-ingredients",
+   "beverages-wholesale",
+   "restaurant-equipment",
+   "refrigeration",
+   "recruitment-staffing",
+   "live-entertainment"
+  ],
+  "moments": [
+   "visiting-a-destination",
+   "honeymoon-or-anniversary",
+   "night-out",
+   "business-event"
+  ],
+  "hope": "Visitors staying nearby choose where to eat through their tour operator, villa host or wedding planner. Those near you are advertising now; give them a table offer to pass on.",
+  "partner": "Villa rentals and tour operators near you — their guests arrive with no dinner plans and ask the host. Ask for a place in the welcome pack and offer a set dinner for their guests.",
+  "skip": false
+ },
+ "resort-dining": {
+  "sells": [
+   "catering",
+   "events-venues"
+  ],
+  "to": "both",
+  "needs": [
+   "meat-seafood",
+   "farm-produce",
+   "food-ingredients",
+   "beverages-wholesale",
+   "restaurant-equipment",
+   "refrigeration",
+   "recruitment-staffing",
+   "live-entertainment"
+  ],
+  "moments": [
+   "visiting-a-destination",
+   "honeymoon-or-anniversary",
+   "night-out",
+   "business-event"
+  ],
+  "hope": "Visitors staying nearby choose where to eat through their tour operator, villa host or wedding planner. Those near you are advertising now; give them a table offer to pass on.",
+  "partner": "Villa rentals and tour operators near you — their guests arrive with no dinner plans and ask the host. Ask for a place in the welcome pack and offer a set dinner for their guests.",
+  "skip": false
+ },
+ "roofing-and-siding-contractor": {
+  "sells": [
+   "trades",
+   "construction"
+  ],
+  "to": "both",
+  "needs": [
+   "building-materials",
+   "lumber-wood",
+   "machinery-tools",
+   "fleet-services",
+   "customer-financing",
+   "equipment-rental",
+   "business-insurance",
+   "client-referrals"
+  ],
+  "moments": [
+   "storm-or-roof-damage",
+   "renovating-home",
+   "selling-a-home",
+   "cutting-energy-bills"
+  ],
+  "hope": "Homeowners call solar installers, insurance agents and estate agents near you before they call a roofer. Agree a referral with them and hear about the job first.",
+  "partner": "Solar energy providers near you — the installer checks the roof before fitting panels and finds the ones that need replacing. Swap referrals: they send worn roofs, you send owners ready for solar.",
+  "skip": false
+ },
+ "financial-advisory-firm": {
+  "sells": [
+   "client-referrals"
+  ],
+  "to": "both",
+  "needs": [
+   "client-referrals",
+   "crm-software",
+   "compliance",
+   "software",
+   "lead-generation",
+   "cybersecurity"
+  ],
+  "moments": [
+   "retirement",
+   "growing-savings",
+   "losing-a-loved-one",
+   "divorce-or-separation"
+  ],
+  "hope": "People retiring or inheriting see their tax preparer and lawyer first. Tax preparation services and law firms near you are advertising for those clients; agree to refer in both directions.",
+  "partner": "Tax preparation services near you — clients show their whole financial picture at tax time, before they ask for advice. Refer clients to each other when a return reveals money that needs a plan.",
+  "skip": false
+ },
+ "massage": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "salon-spa-equipment",
+   "beauty-wholesale",
+   "booking-software",
+   "commercial-laundry",
+   "business-insurance",
+   "patient-referrals",
+   "payments-pos"
+  ],
+  "moments": [
+   "self-care-day",
+   "injury-recovery",
+   "gift-giving",
+   "expecting-a-baby"
+  ],
+  "hope": "People in pain see a chiropractor or acupuncturist first, and yoga students get sore every week. Those clinics and studios near you could send them to your table.",
+  "partner": "Chiropractic clinics near you — patients are adjusted first and told massage will help it last. Ask the clinic to recommend you and send it clients whose pain needs more than massage.",
+  "skip": false
+ },
+ "pizza-restaurant": {
+  "sells": [
+   "catering"
+  ],
+  "to": "both",
+  "needs": [
+   "food-ingredients",
+   "farm-produce",
+   "beverages-wholesale",
+   "restaurant-equipment",
+   "packaging",
+   "delivery-courier",
+   "payments-pos",
+   "refrigeration"
+  ],
+  "moments": [
+   "night-out",
+   "birthday-or-party",
+   "kids-activities",
+   "business-event"
+  ],
+  "hope": "Kids' parties, team nights and class celebrations all end in pizza. Martial arts schools, theme parks and party venues near you are busy now; offer them a group deal.",
+  "partner": "Martial arts schools near you — parents book the class or the party there before anyone thinks about food. Bundle: a party package with your pizzas delivered to the school.",
+  "skip": false
+ },
+ "sleep-clinic": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "medical-equipment",
+   "patient-referrals",
+   "medical-billing",
+   "lab-testing",
+   "booking-software",
+   "software"
+  ],
+  "moments": [
+   "surgery-or-serious-illness",
+   "losing-weight"
+  ],
+  "hope": "Tired patients and snorers tell their family doctor first. Family doctors and health centres near you are advertising for patients; ask them to refer suspected sleep apnoea to you.",
+  "partner": "Family doctors near you — patients mention poor sleep at a routine visit long before a sleep study. Ask the practice to refer them and send a report back after each study.",
+  "skip": false
+ },
+ "trade-association": {
+  "sells": [
+   "media-sponsorship",
+   "staff-training"
+  ],
+  "to": "businesses",
+  "needs": [
+   "events-venues",
+   "software",
+   "crm-software",
+   "content-pr",
+   "printing",
+   "ticketing",
+   "legal"
+  ],
+  "moments": [
+   "business-event",
+   "growing-a-team"
+  ],
+  "hope": "Suppliers to your members are advertising to reach them one at a time. Offer equipment dealers, insurers and software firms a sponsorship that reaches all of them at once.",
+  "partner": "Business hotels — members choose the conference before they book a room. Bundle: a member room rate with registration, and the hotel as host venue.",
+  "skip": false
+ },
+ "bridal-jewelry": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "gemstones-diamonds",
+   "precious-metals",
+   "jewelry-wholesale",
+   "packaging",
+   "customer-financing",
+   "ecommerce-platform",
+   "business-insurance"
+  ],
+  "moments": [
+   "getting-married",
+   "getting-engaged",
+   "honeymoon-or-anniversary",
+   "gift-giving"
+  ],
+  "hope": "Brides choose jewellery after the dress. Bridal boutiques, makeup artists and wedding photographers see them first, so agree to send brides to each other.",
+  "partner": "Bridal boutiques — brides buy the dress first and then look for jewellery to match. Shared event: a trunk show in the boutique with your pieces styled on its dresses.",
+  "skip": false
+ },
+ "commercial-property-leasing": {
+  "sells": [
+   "commercial-property",
+   "property-management"
+  ],
+  "to": "businesses",
+  "needs": [
+   "real-estate-services",
+   "legal",
+   "facility-maintenance",
+   "cleaning-services",
+   "security-services",
+   "construction",
+   "business-insurance",
+   "client-referrals"
+  ],
+  "moments": [
+   "opening-premises",
+   "office-move",
+   "starting-a-business",
+   "factory-expansion"
+  ],
+  "hope": "Restaurants, clinics and yoga studios that advertise hard are the ones about to open a second site. Show them your vacant units before they call a broker.",
+  "partner": "Community banks near you — an owner asks the bank for an expansion loan before signing a lease. Swap referrals: the bank sends owners looking for space, you send tenants who need fit-out finance.",
+  "skip": false
+ },
+ "handyman-services": {
+  "sells": [
+   "facility-maintenance",
+   "trades"
+  ],
+  "to": "both",
+  "needs": [
+   "machinery-tools",
+   "building-materials",
+   "paint-decorating",
+   "plumbing-supplies",
+   "electrical-supplies",
+   "fleet-services",
+   "booking-software",
+   "client-referrals"
+  ],
+  "moments": [
+   "seasonal-home-upkeep",
+   "selling-a-home",
+   "moving-house",
+   "renovating-home"
+  ],
+  "hope": "Landlords and home sellers need small repairs done before the next viewing. Property managers, estate agents and home inspectors near you could send that work to you.",
+  "partner": "Home inspection services near you — the inspector's report lists the repairs before the sale closes. Ask to be the handyman named beside the report and offer a fixed price for the list.",
+  "skip": false
+ },
+ "handyman-service": {
+  "sells": [
+   "facility-maintenance",
+   "trades"
+  ],
+  "to": "both",
+  "needs": [
+   "machinery-tools",
+   "building-materials",
+   "paint-decorating",
+   "plumbing-supplies",
+   "electrical-supplies",
+   "fleet-services",
+   "booking-software",
+   "client-referrals"
+  ],
+  "moments": [
+   "seasonal-home-upkeep",
+   "selling-a-home",
+   "moving-house",
+   "renovating-home"
+  ],
+  "hope": "Landlords and home sellers need small repairs done before the next viewing. Property managers, estate agents and home inspectors near you could send that work to you.",
+  "partner": "Home inspection services near you — the inspector's report lists the repairs before the sale closes. Ask to be the handyman named beside the report and offer a fixed price for the list.",
+  "skip": false
+ },
+ "mattress-store": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "furniture-fixtures",
+   "home-goods-wholesale",
+   "customer-financing",
+   "delivery-courier",
+   "warehousing-fulfillment",
+   "payments-pos"
+  ],
+  "moments": [
+   "furnishing-a-home",
+   "moving-house",
+   "injury-recovery"
+  ],
+  "hope": "People with bad backs hear 'change your mattress' from a chiropractor, and movers see the old one. Chiropractors, sleep clinics and movers near you could send buyers.",
+  "partner": "Chiropractic clinics near you — patients are treated for back pain before they think about their bed. Shared event: a sleep-posture session in your shop led by the chiropractor.",
+  "skip": false
+ },
+ "photo-editing-presets": {
+  "sells": [],
+  "to": "both",
+  "needs": [
+   "ecommerce-platform",
+   "affiliates-partners",
+   "influencers",
+   "payments-pos",
+   "hosting-cloud",
+   "software"
+  ],
+  "moments": [
+   "creative-hobby"
+  ],
+  "hope": "New photographers buy a course before they buy presets. Photography workshops and online photography courses are advertising to them; offer an affiliate deal.",
+  "partner": "Online photography courses — learners enrol before they develop an editing style. Co-market: your presets free with the course, the course promoted to your buyers.",
+  "skip": false
+ },
+ "thought-leadership": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [],
+  "moments": [],
+  "hope": "",
+  "partner": "",
+  "skip": true
+ },
+ "academic-publishing": {
+  "sells": [
+   "books-learning-materials",
+   "content-licensing"
+  ],
+  "to": "both",
+  "needs": [
+   "printing",
+   "software",
+   "translation",
+   "content-pr",
+   "logistics-shipping",
+   "hosting-cloud"
+  ],
+  "moments": [
+   "going-to-university",
+   "releasing-creative-work"
+  ],
+  "hope": "Universities, community colleges and online degree programmes are advertising for students, and every new course needs texts. Offer their faculties inspection copies and a licence.",
+  "partner": "Education websites — learners study online before they buy the full text. Co-market: license chapters to their courses, with a link to buy the book.",
+  "skip": false
+ },
+ "book-series": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "printing",
+   "content-pr",
+   "ecommerce-platform",
+   "influencers",
+   "translation",
+   "content-licensing"
+  ],
+  "moments": [
+   "gift-giving"
+  ],
+  "hope": "Readers find their next series through newsletters, podcasts and bloggers. Those publishers are advertising for audiences now; offer their readers a free first book.",
+  "partner": "Serialized fiction publishers — readers who finish a serial look for a full series next. Co-market: a sample of book one at the end of their stories, their app in your back pages.",
+  "skip": false
+ },
+ "counseling-service": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "patient-referrals",
+   "booking-software",
+   "medical-billing",
+   "software",
+   "compliance",
+   "business-insurance",
+   "telecom-internet"
+  ],
+  "moments": [
+   "mental-health-support",
+   "divorce-or-separation",
+   "losing-a-loved-one"
+  ],
+  "hope": "People in crisis tell their family doctor or divorce lawyer before they look for a counsellor. Those practices near you are advertising now and could recommend you.",
+  "partner": "Family doctors near you — patients describe stress or grief at an appointment before they seek therapy. Ask the practice to refer them to you and confirm you have space for new patients.",
+  "skip": false
+ },
+ "counseling-and-therapy-practice": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "patient-referrals",
+   "booking-software",
+   "medical-billing",
+   "software",
+   "compliance",
+   "business-insurance",
+   "telecom-internet"
+  ],
+  "moments": [
+   "mental-health-support",
+   "divorce-or-separation",
+   "losing-a-loved-one"
+  ],
+  "hope": "People in crisis tell their family doctor or divorce lawyer before they look for a counsellor. Those practices near you are advertising now and could recommend you.",
+  "partner": "Family doctors near you — patients describe stress or grief at an appointment before they seek therapy. Ask the practice to refer them to you and confirm you have space for new patients.",
+  "skip": false
+ },
+ "mental-health-counseling-practice": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "patient-referrals",
+   "booking-software",
+   "medical-billing",
+   "software",
+   "compliance",
+   "business-insurance",
+   "telecom-internet"
+  ],
+  "moments": [
+   "mental-health-support",
+   "divorce-or-separation",
+   "losing-a-loved-one"
+  ],
+  "hope": "People in crisis tell their family doctor or divorce lawyer before they look for a counsellor. Those practices near you are advertising now and could recommend you.",
+  "partner": "Family doctors near you — patients describe stress or grief at an appointment before they seek therapy. Ask the practice to refer them to you and confirm you have space for new patients.",
+  "skip": false
+ },
+ "fitness-apps": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "software-development",
+   "hosting-cloud",
+   "content-licensing",
+   "influencers",
+   "payments-pos",
+   "affiliates-partners",
+   "ai-automation"
+  ],
+  "moments": [
+   "getting-fit",
+   "losing-weight"
+  ],
+  "hope": "People starting to get fit buy kit and supplements in the same week. Sportswear and supplement brands are advertising to them; trade a free trial for space in their emails.",
+  "partner": "Vitamin and supplement brands — people buy supplements the week they start a plan. Co-market: a free trial in every parcel, their discount code inside your app.",
+  "skip": false
+ },
+ "immigration-law": {
+  "sells": [
+   "legal"
+  ],
+  "to": "both",
+  "needs": [
+   "client-referrals",
+   "translation",
+   "software",
+   "crm-software",
+   "lead-generation",
+   "customer-support"
+  ],
+  "moments": [
+   "moving-abroad",
+   "growing-a-team",
+   "going-to-university",
+   "getting-married"
+  ],
+  "hope": "People moving country deal with a recruiter or a university first. Healthcare recruiters and universities are advertising now; ask them to refer visa cases to you.",
+  "partner": "Healthcare recruitment firms — the nurse accepts the job before anyone starts the visa. Refer clients to each other: they send hires who need visas, you send clients who need work.",
+  "skip": false
+ },
+ "paint-protection-film": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "plastics-rubber",
+   "auto-parts",
+   "machinery-tools",
+   "booking-software",
+   "commercial-property",
+   "staff-training",
+   "client-referrals"
+  ],
+  "moments": [
+   "buying-a-car",
+   "car-care"
+  ],
+  "hope": "New car owners want the paint protected in the first week. Car dealers and auto detailers near you hand over the keys first; ask them to offer your film.",
+  "partner": "Auto detailing businesses near you — owners book a detail before they hear about film. Swap referrals: detailers suggest film on new cars, you send customers back for regular details.",
+  "skip": false
+ },
+ "trailer-rental": {
+  "sells": [
+   "equipment-rental"
+  ],
+  "to": "both",
+  "needs": [
+   "vehicles",
+   "auto-parts",
+   "fleet-services",
+   "business-insurance",
+   "booking-software",
+   "facility-maintenance"
+  ],
+  "moments": [
+   "moving-house",
+   "renovating-home",
+   "outdoor-and-leisure",
+   "running-a-fleet"
+  ],
+  "hope": "Landscapers, home builders and movers near you are advertising for more jobs, and bigger jobs need a trailer for the day. Offer them a trade rate.",
+  "partner": "Storage businesses near you — people rent a unit before they work out how to haul their things. Bundle: a trailer for the day with the first month of storage.",
+  "skip": false
+ },
+ "women-s-dresses": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "apparel-wholesale",
+   "textiles-fabric",
+   "contract-manufacturing",
+   "ecommerce-platform",
+   "logistics-shipping",
+   "packaging",
+   "influencers"
+  ],
+  "moments": [
+   "special-occasion-look",
+   "getting-married",
+   "night-out",
+   "gift-giving"
+  ],
+  "hope": "Women with a wedding or party ahead book hair and makeup around the dress. Makeup artists, beauty salons and jewellery brands are advertising to them; share an offer.",
+  "partner": "Bridal jewellery brands — guests and bridesmaids pick the dress, then the jewellery. Co-market: styled looks using both, and a discount for buying the pair.",
+  "skip": false
+ },
+ "buffet-restaurants": {
+  "sells": [
+   "catering",
+   "events-venues"
+  ],
+  "to": "both",
+  "needs": [
+   "meat-seafood",
+   "food-ingredients",
+   "farm-produce",
+   "beverages-wholesale",
+   "restaurant-equipment",
+   "refrigeration",
+   "recruitment-staffing",
+   "payments-pos"
+  ],
+  "moments": [
+   "birthday-or-party",
+   "night-out",
+   "visiting-a-destination",
+   "business-event"
+  ],
+  "hope": "Tour groups, office parties and big families need a room that feeds everyone. Tour operators, hotels and event planners near you are advertising now; offer them a group rate.",
+  "partner": "Tour operators near you — they plan the group's day before anyone thinks about lunch. Ask for a place on their itinerary and give them a fixed per-head price.",
+  "skip": false
+ },
+ "seafood-buffets": {
+  "sells": [
+   "catering",
+   "events-venues"
+  ],
+  "to": "both",
+  "needs": [
+   "meat-seafood",
+   "food-ingredients",
+   "farm-produce",
+   "beverages-wholesale",
+   "restaurant-equipment",
+   "refrigeration",
+   "recruitment-staffing",
+   "payments-pos"
+  ],
+  "moments": [
+   "birthday-or-party",
+   "night-out",
+   "visiting-a-destination",
+   "business-event"
+  ],
+  "hope": "Tour groups, office parties and big families need a room that feeds everyone. Tour operators, hotels and event planners near you are advertising now; offer them a group rate.",
+  "partner": "Tour operators near you — they plan the group's day before anyone thinks about lunch. Ask for a place on their itinerary and give them a fixed per-head price.",
+  "skip": false
+ },
+ "children-s-clothing": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "apparel-wholesale",
+   "textiles-fabric",
+   "contract-manufacturing",
+   "ecommerce-platform",
+   "logistics-shipping",
+   "packaging"
+  ],
+  "moments": [
+   "raising-young-kids",
+   "expecting-a-baby",
+   "school-start",
+   "gift-giving"
+  ],
+  "hope": "Parents buy clothes around a new baby, a birthday and each school term. Toy shops and family photographers are advertising to them; share an offer.",
+  "partner": "Family photographers — parents book a shoot and then shop for outfits. Co-market: a styling discount for booked families, your clothes credited in the photographer's galleries.",
+  "skip": false
+ },
+ "construction-equipment": {
+  "sells": [
+   "machinery-tools",
+   "equipment-rental"
+  ],
+  "to": "businesses",
+  "needs": [
+   "auto-parts",
+   "trucking-freight",
+   "business-finance",
+   "customer-financing",
+   "fleet-services",
+   "business-insurance",
+   "staff-training"
+  ],
+  "moments": [
+   "commercial-build",
+   "factory-expansion",
+   "running-a-fleet"
+  ],
+  "hope": "Home builders, landscapers and concrete contractors near you are advertising for more work, and more work needs more machines. Offer them a demo and finance terms.",
+  "partner": "Community banks and credit unions near you — a contractor asks about a loan before choosing a machine. Swap referrals: they send approved buyers, you send buyers who need finance.",
+  "skip": false
+ },
+ "freight-forwarding": {
+  "sells": [
+   "logistics-shipping",
+   "import-export",
+   "trucking-freight",
+   "warehousing-fulfillment"
+  ],
+  "to": "businesses",
+  "needs": [
+   "trucking-freight",
+   "software",
+   "business-insurance",
+   "compliance",
+   "warehousing-fulfillment",
+   "customer-support",
+   "client-referrals"
+  ],
+  "moments": [
+   "launching-a-product",
+   "factory-expansion"
+  ],
+  "hope": "Furniture brands, industrial equipment makers and skincare brands are advertising because they want more orders, and more orders mean more shipments. Quote their lanes now.",
+  "partner": "Truck driver recruitment firms — carriers hire drivers before they can take more loads. Swap referrals: they tell you which carriers have capacity, you send carriers short of drivers.",
+  "skip": false
+ },
+ "makeup-classes": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "beauty-wholesale",
+   "booking-software",
+   "photo-video",
+   "commercial-property",
+   "payments-pos",
+   "salon-spa-equipment"
+  ],
+  "moments": [
+   "creative-hobby",
+   "career-change",
+   "special-occasion-look"
+  ],
+  "hope": "Women who want to learn makeup already follow a salon or a skincare brand. Beauty salons and skincare brands are advertising to them; run a workshop together.",
+  "partner": "Beauty salons near you — clients have their hair done there for years before they want to learn makeup. Shared event: an evening class in the salon, using its chairs and your teaching.",
+  "skip": false
+ },
+ "photography-workshops": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "booking-software",
+   "events-venues",
+   "affiliates-partners",
+   "ecommerce-platform",
+   "hosting-cloud",
+   "payments-pos"
+  ],
+  "moments": [
+   "creative-hobby",
+   "career-change"
+  ],
+  "hope": "Beginners buy a camera before they look for a teacher. Camera shops, preset sellers and travel companies are advertising to them now; offer a joint deal.",
+  "partner": "Photo editing preset sellers — new photographers buy presets in the same month they want lessons. Co-market: their presets free with your course, your course in their emails.",
+  "skip": false
+ },
+ "online-photography-courses": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "booking-software",
+   "events-venues",
+   "affiliates-partners",
+   "ecommerce-platform",
+   "hosting-cloud",
+   "payments-pos"
+  ],
+  "moments": [
+   "creative-hobby",
+   "career-change"
+  ],
+  "hope": "Beginners buy a camera before they look for a teacher. Camera shops, preset sellers and travel companies are advertising to them now; offer a joint deal.",
+  "partner": "Photo editing preset sellers — new photographers buy presets in the same month they want lessons. Co-market: their presets free with your course, your course in their emails.",
+  "skip": false
+ },
+ "photography-education": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "booking-software",
+   "events-venues",
+   "affiliates-partners",
+   "ecommerce-platform",
+   "hosting-cloud",
+   "payments-pos"
+  ],
+  "moments": [
+   "creative-hobby",
+   "career-change"
+  ],
+  "hope": "Beginners buy a camera before they look for a teacher. Camera shops, preset sellers and travel companies are advertising to them now; offer a joint deal.",
+  "partner": "Photo editing preset sellers — new photographers buy presets in the same month they want lessons. Co-market: their presets free with your course, your course in their emails.",
+  "skip": false
+ },
+ "speaker": {
+  "sells": [
+   "live-entertainment",
+   "staff-training"
+  ],
+  "to": "businesses",
+  "needs": [
+   "photo-video",
+   "content-pr",
+   "booking-software",
+   "crm-software",
+   "corporate-travel",
+   "client-referrals"
+  ],
+  "moments": [
+   "business-event",
+   "fundraising-event"
+  ],
+  "hope": "Trade associations, universities and business hotels are advertising their next conference, and every programme needs a speaker. Send the organisers your topic and a clip.",
+  "partner": "Business hotels — organisers book the room before they fill the programme. Ask for a place on the hotel's event-supplier list and offer its clients a set fee.",
+  "skip": false
+ },
+ "acupuncture": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "medical-equipment",
+   "patient-referrals",
+   "booking-software",
+   "medical-billing",
+   "business-insurance",
+   "commercial-laundry"
+  ],
+  "moments": [
+   "injury-recovery",
+   "trying-for-a-baby",
+   "self-care-day",
+   "mental-health-support"
+  ],
+  "hope": "People in pain or trying for a baby see a chiropractor or fertility doctor first. Those clinics near you are advertising now; ask them to recommend you alongside treatment.",
+  "partner": "Fertility doctors near you — couples start treatment at the clinic and then look for anything that helps. Ask the clinic to recommend you and keep it informed about shared patients.",
+  "skip": false
+ },
+ "auto-detailing": {
+  "sells": [
+   "fleet-services"
+  ],
+  "to": "both",
+  "needs": [
+   "cleaning-supplies",
+   "chemicals",
+   "machinery-tools",
+   "booking-software",
+   "business-insurance",
+   "client-referrals"
+  ],
+  "moments": [
+   "car-care",
+   "buying-a-car"
+  ],
+  "hope": "Used car dealers and car rental companies near you are advertising for customers, and every car they hand over must look new. Offer them a per-car rate.",
+  "partner": "Paint protection film businesses near you — new owners book film in the first week and want the car kept that way. Swap referrals: they send regular details, you send new cars for film.",
+  "skip": false
+ },
+ "chiropractic-clinics": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "medical-equipment",
+   "patient-referrals",
+   "medical-billing",
+   "booking-software",
+   "business-insurance",
+   "client-referrals"
+  ],
+  "moments": [
+   "injury-recovery",
+   "car-accident",
+   "getting-fit",
+   "expecting-a-baby"
+  ],
+  "hope": "Injured people talk to a lawyer, a yoga teacher or a massage therapist before a chiropractor. Law firms, yoga studios and massage businesses near you could recommend you.",
+  "partner": "Massage businesses near you — people try a massage for back pain before they look for a chiropractor. Recommend each other: they send clients whose pain keeps returning, you send patients who need soft-tissue work.",
+  "skip": false
+ },
+ "dermatology-clinics": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "medical-equipment",
+   "pharma-supplements",
+   "lab-testing",
+   "patient-referrals",
+   "medical-billing",
+   "booking-software",
+   "customer-financing"
+  ],
+  "moments": [
+   "cosmetic-refresh",
+   "surgery-or-serious-illness"
+  ],
+  "hope": "People show a skin problem to their family doctor, pharmacist or beautician first. Family doctors, pharmacies and beauty salons near you could refer them to you.",
+  "partner": "Family doctors near you — patients show a mole or rash to their own doctor first. Ask the practice to refer them and send back a report after each visit.",
+  "skip": false
+ },
+ "industrial-equipment": {
+  "sells": [
+   "machinery-tools"
+  ],
+  "to": "businesses",
+  "needs": [
+   "metals-steel",
+   "electronic-components",
+   "trucking-freight",
+   "business-finance",
+   "contract-manufacturing",
+   "import-export",
+   "staff-training"
+  ],
+  "moments": [
+   "factory-expansion",
+   "commercial-build"
+  ],
+  "hope": "Fastener makers, seafood processors and builders that advertise are chasing more orders, and more orders need more capacity. Offer them a quote before they buy elsewhere.",
+  "partner": "Industrial forklift dealers — a plant that adds a line needs lifting gear the same quarter. Swap referrals on every expansion either of you hears about.",
+  "skip": false
+ },
+ "industrial-fasteners": {
+  "sells": [
+   "machinery-tools",
+   "building-materials"
+  ],
+  "to": "businesses",
+  "needs": [
+   "metals-steel",
+   "machinery-tools",
+   "packaging",
+   "trucking-freight",
+   "import-export",
+   "warehousing-fulfillment"
+  ],
+  "moments": [
+   "factory-expansion",
+   "commercial-build"
+  ],
+  "hope": "Home builders, roofers and industrial equipment makers are advertising for new work, and every job they win needs fasteners. Offer them stock terms before the order goes elsewhere.",
+  "partner": "Construction equipment dealers — a contractor buys the machine before the consumables for the job. Swap referrals: they name you for fixings, you tell them who is tooling up.",
+  "skip": false
+ },
+ "lab-grown-diamond-rings": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "gemstones-diamonds",
+   "precious-metals",
+   "jewelry-wholesale",
+   "packaging",
+   "customer-financing",
+   "ecommerce-platform",
+   "business-insurance"
+  ],
+  "moments": [
+   "getting-engaged",
+   "getting-married",
+   "honeymoon-or-anniversary",
+   "gift-giving"
+  ],
+  "hope": "Couples who buy a ring book a venue and a photographer next. Team up with wedding venues and photographers, and send each other couples in both directions.",
+  "partner": "Wedding photographers — the ring comes first, and the couple books an engagement shoot within weeks. Co-market: a shoot discount with every ring, your rings shown in their galleries.",
+  "skip": false
+ },
+ "moissanite-jewelry": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "gemstones-diamonds",
+   "precious-metals",
+   "jewelry-wholesale",
+   "packaging",
+   "customer-financing",
+   "ecommerce-platform",
+   "business-insurance"
+  ],
+  "moments": [
+   "getting-engaged",
+   "getting-married",
+   "honeymoon-or-anniversary",
+   "gift-giving"
+  ],
+  "hope": "Couples who buy a ring book a venue and a photographer next. Team up with wedding venues and photographers, and send each other couples in both directions.",
+  "partner": "Wedding photographers — the ring comes first, and the couple books an engagement shoot within weeks. Co-market: a shoot discount with every ring, your rings shown in their galleries.",
+  "skip": false
+ },
+ "makeup-artistry": {
+  "sells": [
+   "wedding-vendors"
+  ],
+  "to": "both",
+  "needs": [
+   "beauty-wholesale",
+   "wedding-vendors",
+   "booking-software",
+   "photo-video",
+   "business-insurance",
+   "client-referrals"
+  ],
+  "moments": [
+   "getting-married",
+   "special-occasion-look",
+   "getting-engaged"
+  ],
+  "hope": "Brides choose a dress and a photographer before they book makeup. Bridal boutiques and photographers near you are advertising to them, so swap referrals.",
+  "partner": "Photographers near you — couples book the photographer months before the makeup. Swap referrals: each recommends the other, and you share the finished pictures.",
+  "skip": false
+ },
+ "online-art-courses": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "hosting-cloud",
+   "ecommerce-platform",
+   "photo-video",
+   "affiliates-partners",
+   "art-craft-supplies",
+   "payments-pos"
+  ],
+  "moments": [
+   "creative-hobby"
+  ],
+  "hope": "Beginners buy paints and paper before they look for lessons. Craft shops and art print sellers are advertising to them; put your course in their parcels.",
+  "partner": "Craft businesses — beginners buy materials first and then wonder how to use them. Co-market: your course code in every order, their kits recommended in your lessons.",
+  "skip": false
+ },
+ "pet-grooming": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "pet-supplies-wholesale",
+   "salon-spa-equipment",
+   "booking-software",
+   "cleaning-supplies",
+   "business-insurance",
+   "payments-pos"
+  ],
+  "moments": [
+   "new-pet"
+  ],
+  "hope": "New dog owners see a vet and a pet shop before the first groom. Vets, pet shops and dog trainers near you could send them to you.",
+  "partner": "Pet shops near you — new owners buy food and a lead there in the first week. Shared event: a puppy's first groom day in the shop.",
+  "skip": false
+ },
+ "pool-villas": {
+  "sells": [
+   "tourism-partners",
+   "events-venues"
+  ],
+  "to": "both",
+  "needs": [
+   "cleaning-services",
+   "hospitality-supplies",
+   "commercial-laundry",
+   "property-management",
+   "booking-software",
+   "facility-maintenance",
+   "tourism-partners",
+   "landscaping"
+  ],
+  "moments": [
+   "planning-a-trip",
+   "honeymoon-or-anniversary",
+   "visiting-a-destination",
+   "getting-married"
+  ],
+  "hope": "Families and couples often choose a villa through a travel agent or wedding planner. Those are advertising for the same trips now; give them a rate and photos to sell.",
+  "partner": "Car rental companies and tour operators near you — guests book the villa first, then need a car and days out. Bundle: one price for villa, car and a tour, sold by all three.",
+  "skip": false
+ },
+ "holiday-villas": {
+  "sells": [
+   "tourism-partners",
+   "events-venues"
+  ],
+  "to": "both",
+  "needs": [
+   "cleaning-services",
+   "hospitality-supplies",
+   "commercial-laundry",
+   "property-management",
+   "booking-software",
+   "facility-maintenance",
+   "tourism-partners",
+   "landscaping"
+  ],
+  "moments": [
+   "planning-a-trip",
+   "honeymoon-or-anniversary",
+   "visiting-a-destination",
+   "getting-married"
+  ],
+  "hope": "Families and couples often choose a villa through a travel agent or wedding planner. Those are advertising for the same trips now; give them a rate and photos to sell.",
+  "partner": "Car rental companies and tour operators near you — guests book the villa first, then need a car and days out. Bundle: one price for villa, car and a tour, sold by all three.",
+  "skip": false
+ },
+ "villa-rentals": {
+  "sells": [
+   "tourism-partners",
+   "events-venues"
+  ],
+  "to": "both",
+  "needs": [
+   "cleaning-services",
+   "hospitality-supplies",
+   "commercial-laundry",
+   "property-management",
+   "booking-software",
+   "facility-maintenance",
+   "tourism-partners",
+   "landscaping"
+  ],
+  "moments": [
+   "planning-a-trip",
+   "honeymoon-or-anniversary",
+   "visiting-a-destination",
+   "getting-married"
+  ],
+  "hope": "Families and couples often choose a villa through a travel agent or wedding planner. Those are advertising for the same trips now; give them a rate and photos to sell.",
+  "partner": "Car rental companies and tour operators near you — guests book the villa first, then need a car and days out. Bundle: one price for villa, car and a tour, sold by all three.",
+  "skip": false
+ },
+ "auto-insurance": {
+  "sells": [
+   "business-insurance"
+  ],
+  "to": "both",
+  "needs": [
+   "lead-generation",
+   "crm-software",
+   "software",
+   "customer-support",
+   "compliance",
+   "client-referrals"
+  ],
+  "moments": [
+   "buying-a-car",
+   "car-accident",
+   "moving-house"
+  ],
+  "hope": "Drivers need cover the day they buy a car. Used car dealers and credit unions near you see them first; ask to quote at the point of sale.",
+  "partner": "Used car dealers near you — the buyer chooses the car before the cover and cannot drive away without it. Ask to quote on the dealer's desk.",
+  "skip": false
+ },
+ "business-hotels": {
+  "sells": [
+   "corporate-travel",
+   "events-venues",
+   "catering"
+  ],
+  "to": "both",
+  "needs": [
+   "hospitality-supplies",
+   "commercial-laundry",
+   "food-ingredients",
+   "beverages-wholesale",
+   "booking-software",
+   "cleaning-services",
+   "recruitment-staffing",
+   "telecom-internet"
+  ],
+  "moments": [
+   "business-event",
+   "planning-a-trip",
+   "visiting-a-destination"
+  ],
+  "hope": "Trade associations, recruiters and universities near you are advertising conferences and interviews, and every one needs rooms. Offer them a corporate rate.",
+  "partner": "Car rental companies near you — business travellers book the room first, then a car. Bundle: one corporate rate for room and car.",
+  "skip": false
+ },
+ "food-truck": {
+  "sells": [
+   "catering"
+  ],
+  "to": "both",
+  "needs": [
+   "food-ingredients",
+   "meat-seafood",
+   "packaging",
+   "restaurant-equipment",
+   "fuel-energy",
+   "payments-pos",
+   "compliance"
+  ],
+  "moments": [
+   "birthday-or-party",
+   "fundraising-event",
+   "business-event",
+   "getting-married"
+  ],
+  "hope": "Food festivals, theme parks and nonprofits near you are advertising events that need food on site. Ask for a pitch at their next date.",
+  "partner": "Music businesses and entertainers near you — organisers book the act before the food. Bundle: offer organisers food and music as one booking.",
+  "skip": false
+ },
+ "nonprofit-foundation": {
+  "sells": [],
+  "to": "both",
+  "needs": [
+   "fundraising-grants",
+   "crm-software",
+   "events-venues",
+   "printing",
+   "accounting",
+   "content-pr",
+   "payments-pos"
+  ],
+  "moments": [
+   "fundraising-event"
+  ],
+  "hope": "Credit unions, community banks and retailers are advertising to the community you serve. Ask them to sponsor your next event or match their customers' donations.",
+  "partner": "Community banks near you — donors bank there before they ever hear of you. Shared event: a giving day in the branch, with the bank matching donations.",
+  "skip": false
+ },
+ "non-governmental-organization-ngo": {
+  "sells": [],
+  "to": "both",
+  "needs": [
+   "fundraising-grants",
+   "crm-software",
+   "events-venues",
+   "translation",
+   "accounting",
+   "content-pr",
+   "payments-pos"
+  ],
+  "moments": [
+   "fundraising-event"
+  ],
+  "hope": "Credit unions, community banks and retailers are advertising to the people who support your work. Ask them to sponsor a campaign or match their customers' donations.",
+  "partner": "Trade associations — their member companies look for a cause to back each year. Co-market: a member appeal run with the association, with sponsors named at its conference.",
+  "skip": false
+ },
+ "online-quizzes": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [],
+  "moments": [],
+  "hope": "",
+  "partner": "",
+  "skip": true
+ },
+ "rv-dealership": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "vehicles",
+   "auto-parts",
+   "customer-financing",
+   "business-insurance",
+   "crm-software",
+   "facility-maintenance"
+  ],
+  "moments": [
+   "outdoor-and-leisure",
+   "retirement",
+   "planning-a-trip"
+  ],
+  "hope": "People about to retire plan the big trip with a financial adviser before they shop for an RV. Advisers, credit unions and marinas near you could send them to you.",
+  "partner": "Credit unions near you — buyers ask what they can borrow before they visit a lot. Ask for a place on the credit union's dealer list and send it buyers who need finance.",
+  "skip": false
+ },
+ "tax-preparation-service": {
+  "sells": [
+   "accounting"
+  ],
+  "to": "both",
+  "needs": [
+   "software",
+   "client-referrals",
+   "crm-software",
+   "cybersecurity",
+   "compliance",
+   "recruitment-staffing"
+  ],
+  "moments": [
+   "tax-season",
+   "starting-a-business",
+   "money-trouble",
+   "divorce-or-separation"
+  ],
+  "hope": "New business owners and home buyers have a tax question within months. Bookkeepers, law firms and estate agents near you are advertising to them; swap referrals before filing season.",
+  "partner": "Bookkeeping services near you — owners hire a bookkeeper in the first year, well before the first return. Swap referrals: they send clients at year end, you send clients with messy books.",
+  "skip": false
+ },
+ "window-and-door-replacement-contractor": {
+  "sells": [
+   "trades",
+   "construction"
+  ],
+  "to": "both",
+  "needs": [
+   "building-materials",
+   "lumber-wood",
+   "machinery-tools",
+   "customer-financing",
+   "fleet-services",
+   "business-insurance",
+   "client-referrals"
+  ],
+  "moments": [
+   "cutting-energy-bills",
+   "renovating-home",
+   "storm-or-roof-damage",
+   "selling-a-home"
+  ],
+  "hope": "Homeowners chasing lower bills call a solar or HVAC firm first. Those near you, and roofers, are advertising now; agree to pass on every draughty house.",
+  "partner": "HVAC services near you — the technician sees the heat escaping before the owner blames the windows. Swap referrals: they send draughty homes, you send homes with tired heating.",
+  "skip": false
+ },
+ "bridal-boutiques": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "apparel-wholesale",
+   "textiles-fabric",
+   "wedding-vendors",
+   "booking-software",
+   "payments-pos",
+   "business-insurance",
+   "client-referrals"
+  ],
+  "moments": [
+   "getting-married",
+   "getting-engaged",
+   "special-occasion-look"
+  ],
+  "hope": "Brides shop for the dress right after the ring and the venue. Jewellers and wedding photographers near you see them first; ask for a place on their supplier list.",
+  "partner": "Photographers near you — couples book the engagement shoot before the dress. Swap referrals: the photographer hands out your appointment card, you recommend the photographer at fittings.",
+  "skip": false
+ },
+ "collision-repair": {
+  "sells": [
+   "fleet-services"
+  ],
+  "to": "both",
+  "needs": [
+   "auto-parts",
+   "chemicals",
+   "machinery-tools",
+   "software",
+   "business-insurance",
+   "client-referrals"
+  ],
+  "moments": [
+   "car-accident",
+   "car-care"
+  ],
+  "hope": "After a crash, drivers call their insurer or a lawyer before a body shop. Auto insurers, law firms and car rental companies near you could send the repair to you.",
+  "partner": "Car rental companies near you — the driver needs a car the same hour the damaged one is dropped off. Bundle: repair with a rental waiting at your door.",
+  "skip": false
+ },
+ "egg-donation-agency": {
+  "sells": [
+   "patient-referrals"
+  ],
+  "to": "both",
+  "needs": [
+   "patient-referrals",
+   "legal",
+   "lab-testing",
+   "compliance",
+   "crm-software",
+   "translation"
+  ],
+  "moments": [
+   "trying-for-a-baby"
+  ],
+  "hope": "Intended parents choose a fertility doctor before they look for a donor. Fertility doctors and law firms are advertising to them now; ask to be the agency they recommend.",
+  "partner": "Fertility doctors — patients learn they need a donor at the clinic, before they know agencies exist. Ask to be on the clinic's recommended list and keep it updated on each match.",
+  "skip": false
+ },
+ "healthcare-recruitment": {
+  "sells": [
+   "recruitment-staffing"
+  ],
+  "to": "businesses",
+  "needs": [
+   "crm-software",
+   "software",
+   "lead-generation",
+   "compliance",
+   "payroll-hr",
+   "legal"
+  ],
+  "moments": [
+   "growing-a-team",
+   "opening-premises"
+  ],
+  "hope": "Hospitals, retirement villages and clinics that advertise for patients will need more nurses to treat them. Offer them candidates before the rota breaks.",
+  "partner": "Immigration law firms — a clinic hiring from abroad needs the visa before the start date. Swap referrals: you send hires who need visas, they send employers who need staff.",
+  "skip": false
+ },
+ "industrial-forklifts": {
+  "sells": [
+   "machinery-tools",
+   "equipment-rental"
+  ],
+  "to": "businesses",
+  "needs": [
+   "auto-parts",
+   "trucking-freight",
+   "business-finance",
+   "customer-financing",
+   "staff-training",
+   "fleet-services"
+  ],
+  "moments": [
+   "factory-expansion",
+   "running-a-fleet"
+  ],
+  "hope": "Freight forwarders, storage firms and seafood wholesalers are advertising for more volume, and more pallets need more forklifts. Offer them a rental or a service contract.",
+  "partner": "Industrial equipment dealers — a warehouse orders racking and machines before it counts its forklifts. Swap referrals on every expansion either of you hears about.",
+  "skip": false
+ },
+ "landscape-design": {
+  "sells": [
+   "landscaping",
+   "architecture-engineering"
+  ],
+  "to": "both",
+  "needs": [
+   "plants-flowers",
+   "landscaping",
+   "software",
+   "building-materials",
+   "photo-video",
+   "client-referrals"
+  ],
+  "moments": [
+   "outdoor-living",
+   "building-a-home",
+   "renovating-home"
+  ],
+  "hope": "New-home owners plan the garden once the build is agreed. Home builders, home designers and plant nurseries near you meet them first; ask to be the one they name.",
+  "partner": "Home builders near you — the house is designed before the garden. Ask for a place on the builder's recommended list and offer its buyers a concept sketch.",
+  "skip": false
+ },
+ "life-insurance-provider": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "lead-generation",
+   "crm-software",
+   "client-referrals",
+   "compliance",
+   "software",
+   "customer-support"
+  ],
+  "moments": [
+   "buying-a-home",
+   "expecting-a-baby",
+   "getting-married",
+   "retirement"
+  ],
+  "hope": "People take out life cover when they get a mortgage or have a baby. Credit unions, estate agents and financial advisers are advertising to them; ask to quote their clients.",
+  "partner": "Financial advisory firms — families review their money with an adviser before they think about cover. Swap referrals: advisers send clients who need cover, you send policyholders who need a plan.",
+  "skip": false
+ },
+ "online-ai-courses": {
+  "sells": [
+   "staff-training"
+  ],
+  "to": "both",
+  "needs": [
+   "hosting-cloud",
+   "ai-automation",
+   "affiliates-partners",
+   "content-pr",
+   "payments-pos",
+   "software"
+  ],
+  "moments": [
+   "career-change",
+   "growing-a-team"
+  ],
+  "hope": "Marketing agencies, law firms and bookkeepers are advertising for work their staff must now do with AI. Offer them team training rather than single seats.",
+  "partner": "Career services — people changing career ask an adviser which skills to add before they buy a course. Co-market: a discount for the adviser's clients, the service named in your emails.",
+  "skip": false
+ },
+ "permanent-makeup-studio": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "beauty-wholesale",
+   "salon-spa-equipment",
+   "booking-software",
+   "staff-training",
+   "business-insurance",
+   "compliance",
+   "customer-financing"
+  ],
+  "moments": [
+   "cosmetic-refresh",
+   "special-occasion-look",
+   "getting-married"
+  ],
+  "hope": "Women who pay for lashes, brows or injectables are the ones who book permanent makeup. Beauty salons and med spas near you could recommend you.",
+  "partner": "Beauty salons near you — clients have brows tinted there for years before they consider permanent makeup. Swap recommendations: the salon suggests you, you send clients back for hair and nails.",
+  "skip": false
+ },
+ "print-magazines": {
+  "sells": [
+   "media-sponsorship",
+   "content-pr"
+  ],
+  "to": "both",
+  "needs": [
+   "printing",
+   "logistics-shipping",
+   "photo-video",
+   "content-licensing",
+   "crm-software",
+   "software"
+  ],
+  "moments": [],
+  "hope": "Luxury furniture brands, resorts and jewellers are already paying to reach your readers online. Offer them a page while their campaigns are running.",
+  "partner": "Newsletter publishers — readers follow a subject in print and by email, and advertisers buy each separately. Co-market: sell one package across both.",
+  "skip": false
+ },
+ "accounting-software": {
+  "sells": [
+   "software"
+  ],
+  "to": "businesses",
+  "needs": [
+   "hosting-cloud",
+   "software-development",
+   "cybersecurity",
+   "affiliates-partners",
+   "customer-support",
+   "compliance",
+   "payments-pos"
+  ],
+  "moments": [
+   "starting-a-business",
+   "tax-season",
+   "growing-a-team"
+  ],
+  "hope": "Bookkeepers and tax preparers choose the software their clients end up paying for. They are advertising for new clients now; offer them a partner plan.",
+  "partner": "Community banks — a new business opens an account before it picks accounting software. Co-market: a free trial with every new business account, with the bank feed built in.",
+  "skip": false
+ },
+ "auto-parts": {
+  "sells": [
+   "auto-parts"
+  ],
+  "to": "both",
+  "needs": [
+   "wholesale-distribution",
+   "warehousing-fulfillment",
+   "logistics-shipping",
+   "ecommerce-platform",
+   "delivery-courier",
+   "software",
+   "import-export"
+  ],
+  "moments": [
+   "car-care"
+  ],
+  "hope": "Garages, collision repair shops and used car dealers near you are advertising for more cars, and every car needs parts. Offer a trade account with same-day delivery.",
+  "partner": "Auto detailing businesses near you — owners who pay to keep a car looking good also buy accessories. Swap referrals: detailers suggest your parts, you hand out their voucher.",
+  "skip": false
+ },
+ "bookkeeping-service": {
+  "sells": [
+   "accounting",
+   "payroll-hr"
+  ],
+  "to": "businesses",
+  "needs": [
+   "software",
+   "client-referrals",
+   "crm-software",
+   "cybersecurity",
+   "recruitment-staffing",
+   "staff-training"
+  ],
+  "moments": [
+   "starting-a-business",
+   "tax-season",
+   "growing-a-team"
+  ],
+  "hope": "Contractors, clinics and restaurants that advertise are growing, and growth is when the books fall behind. Offer them a monthly close before tax season.",
+  "partner": "Law firms near you — a founder registers the company with a lawyer before opening the books. Swap referrals: lawyers send new companies, you send clients who need contracts.",
+  "skip": false
+ },
+ "career-service": {
+  "sells": [
+   "recruitment-staffing",
+   "staff-training"
+  ],
+  "to": "both",
+  "needs": [
+   "crm-software",
+   "software",
+   "booking-software",
+   "content-pr",
+   "student-referrals",
+   "client-referrals"
+  ],
+  "moments": [
+   "career-change",
+   "going-to-university",
+   "growing-a-team"
+  ],
+  "hope": "People rethinking their career often enrol on a course first. MBA programmes, community colleges and online course makers are advertising to them; ask to be the service they recommend.",
+  "partner": "Community colleges — learners enrol before they think about the job at the end. Ask for a place on the college's careers list and run a CV workshop for its students.",
+  "skip": false
+ },
+ "copper-jewelry": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "metals-steel",
+   "jewelry-wholesale",
+   "packaging",
+   "ecommerce-platform",
+   "logistics-shipping",
+   "photo-video"
+  ],
+  "moments": [
+   "gift-giving",
+   "self-care-day"
+  ],
+  "hope": "People who buy copper bracelets also shop for supplements and yoga classes. Supplement brands, yoga studios and craft shops are advertising to them; offer a shared giveaway.",
+  "partner": "Vitamin and supplement brands — the same wellness shoppers buy both in one sitting. Co-market: a joint giveaway and a discount code in each other's parcels.",
+  "skip": false
+ },
+ "custom-closets": {
+  "sells": [
+   "furniture-fixtures"
+  ],
+  "to": "both",
+  "needs": [
+   "lumber-wood",
+   "machinery-tools",
+   "software",
+   "customer-financing",
+   "fleet-services",
+   "client-referrals"
+  ],
+  "moments": [
+   "furnishing-a-home",
+   "renovating-home",
+   "building-a-home",
+   "moving-house"
+  ],
+  "hope": "Homeowners plan storage after the builder or designer has left. Home builders, home designers and estate agents near you could bring you in before move-in day.",
+  "partner": "Home builders near you — buyers choose the floor plan before they think about storage. Ask for a place on the builder's upgrade list and offer a fitted price per plan.",
+  "skip": false
+ },
+ "family-photography": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "printing",
+   "software",
+   "booking-software",
+   "computers-devices",
+   "business-insurance",
+   "client-referrals"
+  ],
+  "moments": [
+   "expecting-a-baby",
+   "raising-young-kids",
+   "gift-giving"
+  ],
+  "hope": "New parents visit a toy shop and a children's clothing shop before they think of photos. Those shops near you are advertising to them and could hand out your offer.",
+  "partner": "Children's clothing businesses near you — parents buy the outfit before they book the shoot. Shared event: mini sessions in the shop, with outfits from its rails.",
+  "skip": false
+ },
+ "food-festivals": {
+  "sells": [
+   "media-sponsorship",
+   "events-venues"
+  ],
+  "to": "both",
+  "needs": [
+   "events-venues",
+   "ticketing",
+   "live-entertainment",
+   "security-services",
+   "equipment-rental",
+   "waste-recycling",
+   "business-insurance"
+  ],
+  "moments": [
+   "night-out",
+   "visiting-a-destination",
+   "fundraising-event"
+  ],
+  "hope": "Restaurants, food trucks and seafood suppliers near you are advertising for the crowd you gather. Offer them a stall or a sponsorship before your next date.",
+  "partner": "Hotels and villa rentals near you — visitors book a bed before they plan the weekend. Bundle: a room-and-ticket package the hotel sells for your dates.",
+  "skip": false
+ },
+ "hardware-store": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "machinery-tools",
+   "building-materials",
+   "paint-decorating",
+   "plumbing-supplies",
+   "electrical-supplies",
+   "wholesale-distribution",
+   "payments-pos"
+  ],
+  "moments": [
+   "seasonal-home-upkeep",
+   "renovating-home",
+   "moving-house",
+   "outdoor-living"
+  ],
+  "hope": "New homeowners start fixing things the week they move in. Estate agents, home inspectors and handymen near you see them first and could send them to your counter.",
+  "partner": "Home inspection services near you — the report lists every repair before the buyer owns a screwdriver. Ask the inspector to hand out your discount with the report.",
+  "skip": false
+ },
+ "house-painting-contractor": {
+  "sells": [
+   "trades"
+  ],
+  "to": "both",
+  "needs": [
+   "paint-decorating",
+   "machinery-tools",
+   "equipment-rental",
+   "fleet-services",
+   "booking-software",
+   "business-insurance",
+   "client-referrals"
+  ],
+  "moments": [
+   "selling-a-home",
+   "renovating-home",
+   "moving-house",
+   "seasonal-home-upkeep"
+  ],
+  "hope": "Sellers repaint before listing and buyers repaint before moving in. Estate agents, home designers and apartment communities near you know both dates; ask for their painting jobs.",
+  "partner": "Estate agents near you — the agent walks the house before it is listed and tells the seller what to freshen up. Ask for a place on the agent's list and promise a start date within a week.",
+  "skip": false
+ },
+ "luxury-furniture": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "furniture-fixtures",
+   "lumber-wood",
+   "textiles-fabric",
+   "logistics-shipping",
+   "warehousing-fulfillment",
+   "interior-design",
+   "photo-video"
+  ],
+  "moments": [
+   "furnishing-a-home",
+   "buying-a-home",
+   "renovating-home"
+  ],
+  "hope": "Buyers of high-end homes hire an interior designer before they choose furniture. Home designers, home builders and luxury apartment developers near you could specify your pieces.",
+  "partner": "Home design businesses near you — clients sign with the designer before they see a single sofa. Shared event: a private showroom evening for the designer's clients.",
+  "skip": false
+ },
+ "marina": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "fuel-energy",
+   "facility-maintenance",
+   "security-services",
+   "business-insurance",
+   "booking-software",
+   "construction",
+   "waste-recycling"
+  ],
+  "moments": [
+   "outdoor-and-leisure",
+   "visiting-a-destination",
+   "retirement"
+  ],
+  "hope": "Boat owners choose a berth after they choose the boat. Boat dealers, RV dealerships and beachfront resorts near you meet them first; ask to be the marina they suggest.",
+  "partner": "Beachfront resorts near you — guests book the stay before they think about a day on the water. Bundle: a berth or charter day sold with the resort's rooms.",
+  "skip": false
+ },
+ "moving-services": {
+  "sells": [],
+  "to": "both",
+  "needs": [
+   "fleet-services",
+   "packaging",
+   "warehousing-fulfillment",
+   "business-insurance",
+   "booking-software",
+   "recruitment-staffing",
+   "equipment-rental",
+   "client-referrals"
+  ],
+  "moments": [
+   "moving-house",
+   "buying-a-home",
+   "selling-a-home",
+   "office-move"
+  ],
+  "hope": "Every home sold near you needs a mover within weeks. Local estate agents and credit unions know the dates first, so ask to be the mover they recommend.",
+  "partner": "Estate agents near you — the agent knows the completion date before the boxes are bought. Ask for a place on the agent's list and offer its buyers a fixed-price quote.",
+  "skip": false
+ },
+ "new-build-apartments": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "real-estate-services",
+   "mortgage-lending",
+   "construction",
+   "interior-design",
+   "photo-video",
+   "legal",
+   "lead-generation",
+   "client-referrals"
+  ],
+  "moments": [
+   "buying-a-home",
+   "property-investing",
+   "moving-abroad"
+  ],
+  "hope": "Buyers and investors get a loan agreed and an agent's shortlist before they view. Credit unions and estate agents near you are advertising now; give them your units to show.",
+  "partner": "Estate agents near you — buyers ask an agent what is available before they find a development. Ask for a place on the agent's shortlist and hold a preview for its buyers.",
+  "skip": false
+ },
+ "pdf-tools": {
+  "sells": [
+   "software"
+  ],
+  "to": "both",
+  "needs": [
+   "hosting-cloud",
+   "software-development",
+   "affiliates-partners",
+   "payments-pos",
+   "cybersecurity",
+   "customer-support"
+  ],
+  "moments": [],
+  "hope": "Law firms, bookkeepers and estate agents push paperwork all day and are advertising for more clients. Offer them a team plan instead of single licences.",
+  "partner": "Accounting software firms — an office buys its accounts package before it sorts out documents. Co-market: an integration and a joint offer to both customer lists.",
+  "skip": false
+ },
+ "solar-energy-provider": {
+  "sells": [
+   "electricity-solar"
+  ],
+  "to": "both",
+  "needs": [
+   "electrical-supplies",
+   "machinery-tools",
+   "customer-financing",
+   "trades",
+   "lead-generation",
+   "fleet-services",
+   "compliance",
+   "client-referrals"
+  ],
+  "moments": [
+   "cutting-energy-bills",
+   "building-a-home",
+   "renovating-home",
+   "storm-or-roof-damage"
+  ],
+  "hope": "Homeowners replacing a roof or a heating system are already thinking about bills. Roofers, HVAC firms and home builders near you could bring you in on the same job.",
+  "partner": "Roofing and siding contractors near you — the roof is replaced before panels go on it. Bundle: one quote for a new roof with solar fitted.",
+  "skip": false
+ },
+ "student-housing": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "property-management",
+   "furniture-fixtures",
+   "cleaning-services",
+   "facility-maintenance",
+   "telecom-internet",
+   "security-services",
+   "student-referrals",
+   "software"
+  ],
+  "moments": [
+   "going-to-university",
+   "renting-an-apartment",
+   "moving-abroad"
+  ],
+  "hope": "Students accept a university place before they look for a room. Universities, community colleges and immigration lawyers are advertising to them now; ask for a place on their housing list.",
+  "partner": "Public universities near you — students accept the offer first and ask the university where to live. Ask for a place on its housing list and hold rooms for its late applicants.",
+  "skip": false
+ },
+ "truck-driver-recruitment": {
+  "sells": [
+   "recruitment-staffing"
+  ],
+  "to": "businesses",
+  "needs": [
+   "lead-generation",
+   "crm-software",
+   "software",
+   "staff-training",
+   "compliance",
+   "payroll-hr"
+  ],
+  "moments": [
+   "running-a-fleet",
+   "growing-a-team"
+  ],
+  "hope": "Freight forwarders, movers and equipment dealers are advertising for more loads, and more loads need more drivers. Offer them licensed drivers before trucks sit idle.",
+  "partner": "Construction equipment and truck dealers — a fleet orders the trucks before it finds drivers for them. Swap referrals: dealers tell you who is adding trucks, you send fleets ready to buy.",
+  "skip": false
+ }
+}

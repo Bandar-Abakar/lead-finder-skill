@@ -1,0 +1,232 @@
+{
+ "engagement-rings": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "gemstones-diamonds",
+   "precious-metals",
+   "jewelry-wholesale",
+   "customer-financing",
+   "business-insurance",
+   "packaging",
+   "photo-video"
+  ],
+  "moments": [
+   "getting-engaged",
+   "getting-married"
+  ],
+  "hope": "Couples who buy a ring book a venue and a photographer next. Team up with the ones near you and send each other couples in both directions.",
+  "partner": "Pre-wedding photographers near you — someone planning a proposal books the photographer and buys the ring in the same weeks. Swap referrals in both directions.",
+  "skip": false
+ },
+ "wedding-venues": {
+  "sells": [
+   "events-venues"
+  ],
+  "to": "both",
+  "needs": [
+   "wedding-vendors",
+   "catering",
+   "beverages-wholesale",
+   "live-entertainment",
+   "furniture-fixtures",
+   "commercial-laundry",
+   "landscaping",
+   "booking-software"
+  ],
+  "moments": [
+   "getting-married",
+   "business-event",
+   "birthday-or-party"
+  ],
+  "hope": "Couples buy the ring, then choose a venue. Engagement-ring shops, bridal boutiques and wedding planners near you meet them first and are advertising now; ask them to recommend you.",
+  "partner": "Engagement-ring shops near you — couples buy the ring weeks before they look at venues. Swap referrals: the jeweller hands out your brochure, you recommend it for wedding bands.",
+  "skip": false
+ },
+ "florists": {
+  "sells": [
+   "wedding-vendors",
+   "plants-flowers"
+  ],
+  "to": "both",
+  "needs": [
+   "plants-flowers",
+   "packaging",
+   "refrigeration",
+   "delivery-courier",
+   "fleet-services",
+   "payments-pos"
+  ],
+  "moments": [
+   "getting-married",
+   "losing-a-loved-one",
+   "gift-giving",
+   "getting-engaged"
+  ],
+  "hope": "Couples and grieving families choose flowers after they choose a venue or a funeral home. Wedding venues and funeral services near you are advertising now; ask to be their florist.",
+  "partner": "Wedding venues near you — couples book the venue first and ask it who does flowers. Ask for a place on its recommended-suppliers list and dress its rooms for open days.",
+  "skip": false
+ },
+ "wedding-photography": {
+  "sells": [],
+  "to": "consumers",
+  "needs": [
+   "client-referrals",
+   "printing",
+   "software",
+   "crm-software",
+   "business-insurance"
+  ],
+  "moments": [
+   "getting-married",
+   "getting-engaged"
+  ],
+  "hope": "Engaged couples book a venue and a planner before a photographer. Wedding venues and planners near you are advertising for couples now; ask for a place on their recommended list.",
+  "partner": "Wedding venues near you — couples book the venue first and ask it who to hire. Ask for a place on its recommended-suppliers list and offer the venue free photos of its rooms.",
+  "skip": false
+ },
+ "wholesale-jewelry": {
+  "sells": [
+   "jewelry-wholesale",
+   "gemstones-diamonds"
+  ],
+  "to": "businesses",
+  "needs": [
+   "precious-metals",
+   "gemstones-diamonds",
+   "contract-manufacturing",
+   "packaging",
+   "logistics-shipping",
+   "import-export",
+   "business-insurance"
+  ],
+  "moments": [],
+  "hope": "Jewelry stores, engagement-ring shops and fashion-accessory sellers are advertising for customers now, and they need fresh stock to show. Send them your catalogue and trade terms.",
+  "partner": "Trade show organizers — shop buyers place their season's orders at shows. Co-market: a featured stand and a buyers' preview promoted to the show's retailer list.",
+  "skip": false
+ },
+ "marketing-agency": {
+  "sells": [
+   "marketing",
+   "paid-ads",
+   "seo",
+   "social-media",
+   "branding-design"
+  ],
+  "to": "businesses",
+  "needs": [
+   "crm-software",
+   "software",
+   "photo-video",
+   "ai-automation",
+   "lead-generation",
+   "recruitment-staffing",
+   "client-referrals"
+  ],
+  "moments": [
+   "winning-more-customers",
+   "launching-a-product",
+   "starting-a-business",
+   "opening-premises"
+  ],
+  "hope": "Clinics, home-service contractors and law firms are already paying for ads, so the budget exists. Show them what their current campaigns miss and ask for a trial month.",
+  "partner": "Bookkeepers and accountants — a growing business talks to them about budgets before it hires an agency. Swap referrals: they name you when a client wants more sales, you send clients whose books need help.",
+  "skip": false
+ },
+ "roofing-contractor": {
+  "sells": [
+   "trades"
+  ],
+  "to": "both",
+  "needs": [
+   "building-materials",
+   "equipment-rental",
+   "business-insurance",
+   "customer-financing",
+   "waste-recycling",
+   "booking-software",
+   "uniforms-workwear"
+  ],
+  "moments": [
+   "storm-or-roof-damage",
+   "cutting-energy-bills",
+   "selling-a-home"
+  ],
+  "hope": "Homeowners call solar installers, insurance agents and estate agents near you before they call a roofer. They are advertising for those homeowners now; agree a referral and hear first.",
+  "partner": "Solar installers near you — homeowners going solar often need the roof fixed before panels go on. Swap referrals: they send roofs that need work, you send owners ready for panels.",
+  "skip": false
+ },
+ "real-estate-agency": {
+  "sells": [
+   "real-estate-services"
+  ],
+  "to": "both",
+  "needs": [
+   "client-referrals",
+   "mortgage-lending",
+   "photo-video",
+   "crm-software",
+   "lead-generation",
+   "signage-displays",
+   "legal"
+  ],
+  "moments": [
+   "buying-a-home",
+   "selling-a-home",
+   "property-investing",
+   "divorce-or-separation"
+  ],
+  "hope": "Buyers talk to a mortgage broker before they view, and sellers call a divorce or probate lawyer before they list. Those firms near you are advertising now; swap referrals.",
+  "partner": "Mortgage brokers near you — buyers get a loan agreed before they view homes, so the broker meets them first. Swap referrals: they send approved buyers, you send buyers who need finance.",
+  "skip": false
+ },
+ "solar-energy-installer": {
+  "sells": [
+   "electricity-solar"
+  ],
+  "to": "both",
+  "needs": [
+   "electrical-supplies",
+   "wholesale-distribution",
+   "customer-financing",
+   "lead-generation",
+   "business-insurance",
+   "booking-software",
+   "recruitment-staffing"
+  ],
+  "moments": [
+   "cutting-energy-bills",
+   "building-a-home",
+   "storm-or-roof-damage"
+  ],
+  "hope": "Homeowners replacing a roof or building a house decide on solar at the same time. Roofers and home builders near you are advertising to them; agree a referral.",
+  "partner": "Roofing contractors near you — homeowners fix the roof before panels go on it. Swap referrals: they send owners with a new roof, you send roofs that need work first.",
+  "skip": false
+ },
+ "printing": {
+  "sells": [
+   "printing",
+   "signage-displays",
+   "branded-merch",
+   "packaging"
+  ],
+  "to": "both",
+  "needs": [
+   "machinery-tools",
+   "chemicals",
+   "branding-design",
+   "delivery-courier",
+   "logistics-shipping",
+   "software"
+  ],
+  "moments": [
+   "starting-a-business",
+   "business-event",
+   "launching-a-product",
+   "fundraising-event"
+  ],
+  "hope": "Event venues, estate agents and new shops near you are advertising, and every campaign needs flyers, signs and banners. Offer them a trade account before they order online.",
+  "partner": "Marketing agencies near you — a business has its campaign designed before anything is printed. Swap referrals: they send the print job, you send customers who need design.",
+  "skip": false
+ }
+}
