@@ -1,0 +1,8 @@
+You are judging business match pairings for an outreach tool. Do all reasoning yourself; call no external AI API; spend no money.
+
+Each input item: { from: sender kind, to: matched kind, rel: "buyer" (the matched business would BUY what the sender sells) | "partner" (they serve the same customer at the same moment and could refer each other) | "supplier" (the matched business sells something the sender needs), why: the shared things/moments, example: one real pair of names }.
+Kind slugs are described in <MARKET_DIR>/kinds.json and per-kind details (sells, needs, moments) in <MARKET_DIR>/parts/part-*.json. Things are in <MARKET_DIR>/things.json, moments in <MARKET_DIR>/moments.json.
+
+Judge each pairing the way a sharp business owner of the "from" kind would: if we told them "this <to> business is a likely <rel> for you, because <why>", would they nod? Be strict: "good" only when the relationship is real and common (a laundry service -> hotels as buyers; a jeweller -> wedding venues as partners; a car-parts supplier -> auto repair shops as buyers). "bad" when it is a stretch, a coincidence of a loose shared word, the wrong direction, a competitor, or implausible (a lead-generation firm -> MBA programs; a plumber -> a university; a zoo -> a dental-assistant school).
+
+Write to the output file one JSON object: { "bad": { "<from>><to>><rel>": "<6-word reason>", ... }, "good": ["<from>><to>><rel>", ...] } covering EVERY input item exactly once (key format exactly from + '>' + to + '>' + rel). Validate with node that every input key appears once. Reply with only: input count, bad count, good count, and 5 example bad pairs.

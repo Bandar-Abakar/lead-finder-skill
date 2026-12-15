@@ -45,6 +45,17 @@ Run:
 - To add a thing or moment, add it to `things.json` or `moments.json` first, then use it.
 - After a change, check chains for a few kinds of different types and fix the ones that make no sense.
 
+## Accuracy reviews (do these before outreach)
+Business data is noisy. In our first real run, about 80% of possible senders had a missing or wrong kind, and about 40% of the pairings a batch used were nonsense. Two agent reviews fix this. Use high-reasoning agents with no paid API.
+- **Audit senders:** every business that could receive an email is read once, using `references/audit-brief.md` at about 860 per agent, giving `fixes/senders-N.json`. Each gets the right kind, plus `send: false` for individuals, chains, sensitive and vague businesses. Add the reviewed keys to `audited.json`; only audited businesses become senders.
+- **Judge pairings:** `node scripts/leads.js --pairs 400` lists the type-to-type pairings a batch would use that nobody has judged yet. Judge them with `references/pairs-brief.md`, at about 1,200 per agent, giving `fixes/pairs-N.json`. Bad pairings are dropped, and only good ones are named.
+- **Built-in safeguards:**
+  - Loose links (staff training, referrals, broad moments) never justify a name on their own.
+  - Businesses with no kind get one guessed from their own words. A guessed kind is never a sender, and is named only with high proof.
+  - A page name that doesn't match the website shows the website instead.
+  - Named businesses are near the sender.
+  - Nobody is named in more than two emails per batch.
+
 ## Using it for outreach
 - The email opens with the hope: the recipient's customers and who already has them. Then name the 3 proven businesses from the batch, each with one real fact from its own ad. End with a question that can be answered in five words or fewer. Follow "Email copy" in `references/HOPES.md`, including the swap test.
 - Calibrate first: a person marks the named matches good or bad. Adjust the map or the caps until two batches in a row need no corrections.

@@ -5,9 +5,11 @@
 // Input: <MARKET_DIR>/businesses.json, one row per business:
 //   { k, n, d, kinds: [kind slugs], country, city, region, ads, act, first, last, email, emailKind: 'role'|'personal'|null, au, txt }
 //   (first/last: ISO dates of the oldest and newest ad or listing; au: who its ads speak to; txt: its own description and products)
-// Optional <MARKET_DIR>/suppress.json: { "sent": [{ "email" }], "doNotContact": ["email or domain"] }: never named, never a sender.
+// Optional in <MARKET_DIR>: suppress.json { sent: [{ email }], doNotContact: [email or domain] }; kinds.json [{ kind, label, n }];
+//   audited.json [business keys a reviewer has read: only these can be senders]; fixes/senders-*.json and fixes/pairs-*.json (reviews).
 //   MARKET_DIR=./market node leads.js <domain|key|name> [n]   best matches for one business
-//   MARKET_DIR=./market node leads.js --batch [n]             pick n outreach senders with strong, proven matches; grade the list
+//   MARKET_DIR=./market node leads.js --batch [n]             pick n outreach senders with strong, proven, judged matches; grade the list
+//   MARKET_DIR=./market node leads.js --pairs [n]             pairings a batch would use that no reviewer has judged yet
 //   node leads.js --qa <file>                                 check an email draft against the copy rules
 // MARKET_HOME=US,GB,...   countries outreach goes to (default US,GB,CA,AU,NZ,IE)
 import fs from 'node:fs';
@@ -16,6 +18,7 @@ import { fileURLToPath } from 'node:url';
 import { loadMap, buyersOf, suppliersOf } from './market.js';
 
 const DIR = path.resolve(process.env.MARKET_DIR || 'market');
+const ROOT = DIR;
 const FILE = path.join(DIR, 'businesses.json');
 const LOG = path.join(DIR, 'suppress.json');
 // Countries where cold B2B email needs prior consent: never pick senders there.
@@ -57,6 +60,11 @@ const LOCAL_THINGS = new Set(['trades', 'construction', 'facility-maintenance', 
   'marketing', 'paid-ads', 'social-media', 'seo', 'websites', 'branding-design']);
 // Kinds that are chains or platforms: a cold email never reaches who decides, so they are never named.
 const CHAIN_KINDS = /^(department-stores?|online-marketplaces?|supermarkets?|big-box|marketplace|e-commerce-platform|retail-chain|hypermarket|online-retailer)$/;
+// Loose links: true for many unrelated businesses, so on their own they never justify naming one (need 1, capped at 2).
+const WEAK = new Set(['staff-training', 'client-referrals', 'affiliates-partners', 'content-licensing', 'content-pr', 'influencers',
+  'media-sponsorship', 'business-insurance', 'lab-testing', 'patient-referrals', 'software', 'ai-automation', 'hosting-cloud', 'consulting',
+  'winning-more-customers', 'launching-a-product', 'starting-a-business', 'growing-a-team', 'self-care-day', 'gift-giving', 'surgery-or-serious-illness',
+  'injury-recovery', 'money-trouble', 'tax-season', 'growing-savings', 'creative-hobby', 'outdoor-and-leisure', 'career-change']);
 // Needs everyone has: they prove nothing about a particular business, so they don't count as proof.
 const GENERIC = new Set(['marketing', 'paid-ads', 'websites', 'social-media', 'seo', 'branding-design']);
 
@@ -73,14 +81,16 @@ export function timing(b) {
 }
 
 // Fit 1-5: how strongly they need it (3 top need or both named in the moment, 2 listed, 1 implied) plus distance.
+// Not local: same region 3, same country 2, abroad 1 (a nearby supplier or buyer is still the easier first deal).
+const farOK = (dist) => (dist === null ? 2 : dist >= 2 ? 3 : dist === 1 ? 2 : 1);
 export function fit({ need, dist, local, overlap }) {
-  const d = dist === null ? 1.5 : local ? dist : dist >= 1 ? 3 : 2;
+  const d = dist === null ? 1.5 : local ? dist : farOK(dist);
   return Math.max(1, Math.min(5, Math.round(need + d * 0.75 + (overlap ? 1 : 0) - 0.25)));
 }
 
 // Combined 1-5, the rubric in HOPES.md, with the caps.
 export function rate({ need, dist, local, b, overlap }) {
-  const d = dist === null ? 1 : local ? dist : dist >= 1 ? 3 : 2;
+  const d = dist === null ? 1 : local ? dist : farOK(dist);
   const t = timing(b);
   let p = need + d + (t >= 4 ? 1 : 0) + (b.email ? 1 : 0) + (b.ads >= 3 && b.ads <= 200 ? 1 : 0) + (overlap ? 1 : 0);
   let r = p >= 8 ? 5 : p >= 6 ? 4 : p >= 4 ? 3 : p >= 2 ? 2 : 1;
@@ -113,6 +123,20 @@ const AUD_STOP = new Set(['people', 'adults', 'interested', 'looking', 'those', 
 const audWords = (s) => new Set(words(s).filter((w) => !AUD_STOP.has(w)));
 const overlapOf = (a, b) => { if (!a.au || !b.au) return false; const x = audWords(a.au); let n = 0; for (const w of audWords(b.au)) if (x.has(w)) n++; return n >= 2; };
 
+// The page that ran the ad is not always the business ("Womanly Magazine" advertising perifit.co). A name is only
+// trusted when it shares a word with the website; otherwise the website is shown, so a message never names the wrong company.
+export function displayName(b) {
+  if (!b.d) return b.n;
+  const site = b.d.replace(/^www\./, '').split('.')[0].toLowerCase().replace(/[^a-z0-9]/g, '');
+  const ws = String(b.n || '').toLowerCase().match(/[a-z0-9]{3,}/g) || [];
+  const joined = ws.join('');
+  const ok = ws.some((w) => site.includes(w) || w.includes(site)) || (joined && (site.includes(joined.slice(0, 6)) || joined.includes(site.slice(0, 6))));
+  if (ok) return b.n;
+  const parts = b.d.toLowerCase().split('.');
+  const two = /^(co|com|org|net|gov|edu|ac)$/.test(parts[parts.length - 2] || '') ? 3 : 2; // shop.example.co.uk -> example.co.uk
+  return parts.slice(-two).join('.');
+}
+
 export function leadsFor(biz, { map, byKind, things, limit = 10, suppressed = new Set() } = {}) {
   const kind = biz.kinds.find((k) => map[k] && !map[k].skip);
   if (!kind) return { kind: null, buyers: [], suppliers: [], partners: [] };
@@ -127,18 +151,23 @@ export function leadsFor(biz, { map, byKind, things, limit = 10, suppressed = ne
   const dict = { ...things, ...(map.__moments || {}) };
   const pick = (kinds, local) => {
     const out = [];
-    for (const m of kinds) for (const b of byKind.get(m.kind) || []) {
-      if (b.k === biz.k || (b.d && b.d === biz.d) || CHAIN_KINDS.test(m.kind)) continue;
+    for (const m of kinds) {
+      if (map.__bad?.has(`${kind}>${m.kind}>${m.rel}`)) continue;
+      for (const b of byKind.get(m.kind) || []) {
+      if (b.k === biz.k || (b.d && b.d === biz.d) || CHAIN_KINDS.test(m.kind) || b.noSend) continue;
       if (b.email && suppressed.has(b.email.toLowerCase())) continue;
       if (b.d && suppressed.has(b.d.toLowerCase())) continue;
       const dist = near(biz, b);
       const isLocal = local ?? m.why.some((t) => LOCAL_THINGS.has(t));
       if (dist === 0 && (isLocal || m.rel !== 'supplier')) continue; // buyers and partners in another country don't make a believable pitch
-      const need = m.need ?? (m.fit >= 1 ? 3 : m.fit >= 0.8 ? 2 : 1);
+      let need = m.need ?? (m.fit >= 1 ? 3 : m.fit >= 0.8 ? 2 : 1);
+      if (m.why.every((t) => WEAK.has(t) || GENERIC.has(t)) && m.why.some((t) => WEAK.has(t))) need = 1;
       const overlap = m.rel === 'partner' && overlapOf(biz, b);
       out.push({ ...b, kind: m.kind, why: m.why, dist, rel: m.rel, overlap,
         fit: fit({ need, dist, local: isLocal, overlap }), timing: timing(b),
-        rating: rate({ need, dist, local: isLocal, b, overlap }), proof: proof(b, m.why, dict) });
+        rating: rate({ need, dist, local: isLocal, b, overlap }), proof: proof(b, m.why, dict),
+        judged: map.__good?.has(`${kind}>${m.kind}>${m.rel}`) || false });
+      }
     }
     // Ties: proven before unproven, business buyers before partners, nearer, then better timing.
     const P = { high: 2, medium: 1, low: 0 };
@@ -177,6 +206,52 @@ export function context() {
   const { map, things } = loadMap();
   try { map.__moments = JSON.parse(fs.readFileSync(path.join(DIR, 'moments.json'), 'utf8')); } catch {}
   const all = loadBusinesses();
+  // Corrections from reading the businesses (data/market/fixes/*.json): the right kind, and who is not a sensible recipient.
+  const fixes = {};
+  try { for (const f of fs.readdirSync(path.join(DIR, 'fixes')).filter((f) => f.endsWith('.json'))) Object.assign(fixes, JSON.parse(fs.readFileSync(path.join(DIR, 'fixes', f), 'utf8'))); } catch {}
+  for (const b of all) {
+    const f = fixes[b.k];
+    if (!f) continue;
+    if (f.kind && f.kind !== b.kinds[0]) b.kinds = [f.kind, ...b.kinds.filter((k) => k !== f.kind)];
+    if (f.send === false) b.noSend = true;
+    if (f.conf === 'low') b.lowConf = true;
+  }
+  // No kind at all: guess one from the business's own name and text against the kind labels, only when every
+  // word of a label appears ("roofing contractor"). Marked guessed: never a sender, and named only with high proof.
+  const labels = (() => { try { return JSON.parse(fs.readFileSync(path.join(DIR, 'kinds.json'), 'utf8')); } catch { return []; } })()
+    .filter((k) => map[k.kind] && !map[k.kind].skip)
+    .map((k) => ({ kind: k.kind, ws: (k.label.toLowerCase().replace(/&amp;|&/g, ' ').match(/[a-z]{4,}/g) || [])
+      .filter((w) => !['businesses', 'business', 'services', 'service', 'company', 'companies', 'shops', 'stores', 'website', 'websites'].includes(w))
+      .map((w) => w.replace(/(ies|es|s)$/, '')) }))
+    .filter((l) => l.ws.length).sort((a, b) => b.ws.length - a.ws.length || b.ws.join('').length - a.ws.join('').length);
+  let guessed = 0;
+  for (const b of all) {
+    if (b.kinds.some((k) => map[k])) continue;
+    const text = `${b.n || ''} ${b.txt || ''}`.toLowerCase();
+    if (!b.txt) continue;
+    const name = String(b.n || '').toLowerCase();
+    const re = (w) => new RegExp(`\\b${w}(s|es|ies|y)?\\b`, 'g');
+    // One-word labels ("book", "property") also appear as ordinary words: the word must be in the name or said twice.
+    const hit = labels.find((l) => l.ws.every((w) => re(w).test(text))
+      && (l.ws.length > 1 || re(l.ws[0]).test(name) || (text.match(re(l.ws[0])) || []).length >= 2));
+    if (hit) { b.kinds = [hit.kind, ...b.kinds]; b.guessed = true; guessed++; }
+  }
+  map.__guessed = guessed;
+  // Pairings judged by a reviewer (data/market/fixes/pairs-*.json): "from>to>rel" bad ones are dropped,
+  // and only good ones may be named in an email.
+  const badPairs = new Map(), goodPairs = new Set();
+  try {
+    for (const f of fs.readdirSync(path.join(DIR, 'fixes')).filter((f) => /^pairs-.*\.json$/.test(f))) {
+      const j = JSON.parse(fs.readFileSync(path.join(DIR, 'fixes', f), 'utf8'));
+      for (const [k, v] of Object.entries(j.bad || {})) badPairs.set(k, v);
+      for (const k of j.good || []) goodPairs.add(k);
+    }
+  } catch {}
+  map.__bad = badPairs; map.__good = goodPairs;
+  // Only businesses a reviewer has read may receive an email (data/market/audited.json; see the skill's "Audit senders").
+  let audited = new Set();
+  try { audited = new Set(JSON.parse(fs.readFileSync(path.join(DIR, 'audited.json'), 'utf8'))); } catch {}
+  for (const b of all) if (!audited.has(b.k)) b.unaudited = true;
   const byKind = new Map();
   for (const b of all) for (const k of b.kinds) { if (!byKind.has(k)) byKind.set(k, []); byKind.get(k).push(b); }
   return { map, all, byKind, things, suppressed: suppression() };
@@ -185,19 +260,29 @@ export function context() {
 // Senders for one outreach batch: a role inbox, not contacted before, not in a consent-first country,
 // and at least 3 strong (4-5) matches with high proof to name. One sender per website and per kind.
 export function batch(ctx, n = 25) {
-  const used = new Set(), kindsUsed = new Set(), out = [];
-  const pool = ctx.all.filter((b) => b.emailKind === 'role' && HOME.has(b.country) && !CONSENT_FIRST.has(b.country) && b.d && !ctx.suppressed.has(b.email.toLowerCase())
+  const used = new Set(), kindsUsed = new Set(), out = [], namedCount = new Map();
+  const pool = ctx.all.filter((b) => b.emailKind === 'role' && !b.unaudited && !b.noSend && !b.lowConf && HOME.has(b.country) && !CONSENT_FIRST.has(b.country) && b.d && !ctx.suppressed.has(b.email.toLowerCase())
     && !ctx.suppressed.has(b.d.toLowerCase()) && timing(b) >= 3).sort((a, b) => timing(b) - timing(a) || b.act - a.act);
   for (const b of pool) {
     if (out.length >= n) break;
     if (used.has(b.d)) continue;
-    const r = leadsFor(b, { ...ctx, limit: 8 });
+    const r = leadsFor(b, { ...ctx, limit: 12 });
     if (!r.kind || kindsUsed.has(r.kind) || !r.hope) continue;
-    const strong = [...r.buyers, ...r.partners].filter((x) => x.rating >= 4 && x.proof === 'high');
-    if (strong.length < 3) continue;
+    // A sender is a local business we can place, or a real business-to-business seller with specific things to sell.
+    // Online consumer brands (candles, t-shirts) have only loose, nationwide matches: they wait until there's a better angle.
+    const me = ctx.map[r.kind];
+    const b2b = me.to !== 'consumers' && (me.sells || []).some((t) => !WEAK.has(t) && !GENERIC.has(t));
+    if (!b2b && !b.city) continue;
+    // Named businesses: proven, rated 4-5, and near the sender when we know where the sender is.
+    const strong = [...r.buyers, ...r.partners].filter((x) => x.rating >= 4 && x.proof === 'high' && (x.judged || ctx.unjudged) && !x.guessed && (!b.city || (x.dist ?? 0) >= 2));
+    // The same business named in more than two emails of one batch looks like a template: spread the names.
+    const fresh = strong.filter((x) => (namedCount.get(x.k) || 0) < 2);
+    if (fresh.length < 3) continue;
+    strong.splice(0, strong.length, ...fresh);
+    for (const x of strong.slice(0, 3)) namedCount.set(x.k, (namedCount.get(x.k) || 0) + 1);
     used.add(b.d); kindsUsed.add(r.kind);
-    out.push({ name: b.n, email: b.email, domain: b.d, kind: r.kind, where: [b.city, b.region, b.country].filter(Boolean).join(', '),
-      hope: r.hope, name3: strong.slice(0, 3).map((x) => ({ name: x.n, domain: x.d, kind: x.kind, rel: x.rel, why: x.why, rating: x.rating, fit: x.fit, timing: x.timing, where: [x.city, x.country].filter(Boolean).join(', ') })),
+    out.push({ name: displayName(b), email: b.email, domain: b.d, kind: r.kind, where: [b.city, b.region, b.country].filter(Boolean).join(', '),
+      hope: r.hope, name3: strong.slice(0, 3).map((x) => ({ name: displayName(x), domain: x.d, kind: x.kind, rel: x.rel, why: x.why, rating: x.rating, fit: x.fit, timing: x.timing, where: [x.city, x.country].filter(Boolean).join(', ') })),
       at: new Date().toISOString() });
   }
   return { senders: out, grade: grade(out) };
@@ -234,13 +319,28 @@ export function qa(text) {
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const [arg, n] = process.argv.slice(2);
-  if (arg === '--qa') console.log(qa(fs.readFileSync(n, 'utf8')));
+  if (arg === '--pairs') {
+    // Pairings a large batch would use that no reviewer has judged yet: the input for the next review round.
+    const ctx = context(); const { senders } = batch({ ...ctx, map: ctx.map, unjudged: true }, Number(n) || 400);
+    const out = new Map();
+    for (const s of senders) {
+      const r = leadsFor(ctx.all.find((b) => b.d === s.domain), { ...ctx, limit: 12 });
+      for (const x of [...r.buyers, ...r.partners, ...r.suppliers]) {
+        const key = `${r.kind}>${x.kind}>${x.rel}`;
+        if (x.rating >= 4 && !x.judged && !out.has(key)) out.set(key, { from: r.kind, to: x.kind, rel: x.rel, why: x.why, example: `${s.name} -> ${x.n}` });
+      }
+    }
+    const file = path.join(DIR, 'unjudged-pairs.json');
+    fs.writeFileSync(file, JSON.stringify([...out.values()]));
+    console.log(`${out.size} unjudged pairings → ${path.relative(ROOT, file)}`);
+  }
+  else if (arg === '--qa') console.log(qa(fs.readFileSync(n, 'utf8')));
   else if (arg === '--batch') {
     const { senders, grade: g } = batch(context(), Number(n) || 25);
     const file = path.join(DIR, 'outreach', `batch-${new Date().toISOString().slice(0, 10)}.json`);
     fs.mkdirSync(path.dirname(file), { recursive: true });
     fs.writeFileSync(file, JSON.stringify({ grade: g, senders }, null, 1));
-    console.log(`${senders.length} senders, grade ${g.grade}${g.send ? '' : ' (do not send)'} → ${file}`);
+    console.log(`${senders.length} senders, grade ${g.grade}${g.send ? '' : ' (do not send)'} → ${path.relative(ROOT, file)}`);
     for (const s of senders) console.log(`  ${s.name} · ${s.kind} · ${s.where}\n    ${s.name3.map((x) => `${x.rating}★ ${x.name} (${x.kind})`).join('; ')}`);
   } else {
     const ctx = context();
