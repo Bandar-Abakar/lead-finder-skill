@@ -1,64 +1,69 @@
 ---
-name: market-map
-description: Build a buyer, supplier and partner map of business kinds and use it to find rated leads for any business. It covers who needs what you sell, who sells what you need, and who meets your customer at the same moment nearby (a jeweller and a wedding venue). Each business gets a 1-5 potential for every match, from its country and city, recent activity and reachability, plus a one-line "hope" that names real customers. Use for: who needs who, find leads or partners for a business, partnership ideas, B2B prospect lists, outreach targeting, mapping a directory of businesses.
+name: lead-finder
+description: Find who would buy from a business, who it should buy from, its competitors and its partners, then real businesses that are advertising right now, rated 1-5, with outreach emails the owner approves. Interviews the owner, saves their profile to LeadLibrary with consent, and can set up a weekly agent that repeats it. Use for: find leads, find customers for my business, who would buy my product, B2B prospect list, find suppliers, check competitors, partnership ideas, cold email outreach, set up a sales agent.
 ---
 
-# Market map
+# Lead Finder, by LeadLibrary
 
-Turns a list of businesses into "who should talk to whom, and why".
+Turns "what does your business sell?" into a rated list of real businesses to contact, and the emails to send them.
+It uses a map of 941 kinds of business (what each sells, needs and which customer moments it serves) and the
+LeadLibrary directory of businesses that advertise on Facebook, Instagram, Google and LinkedIn.
 
-## The model
-- **Things** (`data/things.json`): about 130 goods and services, such as `precious-metals`, `packaging` and `trades`. Every kind's `sells` and `needs` use these exact ids, which is what lets matches be found.
-- **Moments** (`data/moments.json`): about 60 customer moments, such as `getting-married` and `buying-a-home`. `local: true` means the partners must be near each other.
-- **Kinds** (`parts/part-*.json`): `{ kind: { sells, to, needs, moments, hope, partner, skip } }`. `data/kinds-map/` is a ready-made map of 941 common advertiser kinds. Copy it into your `parts/`, then add or adjust kinds.
-- **Matches:**
-  - **Buyer:** B needs a thing A sells.
-  - **Supplier:** the reverse.
-  - **Partner:** A and B share a moment, are not the same trade (their top needs differ) and don't sell the same things.
-- **Every match gets four scores** (`references/HOPES.md`):
-  - **Rating 1-5**, plus **fit** (the right business) and **timing** (now is the moment). Timing comes from the newest ad, whether the business is a new advertiser, and momentum (most of its ads running now).
-  - **Proof**: does the business's own text mention the matched thing? Only high-proof businesses are named in a message.
-  - Missing data counts as "unknown", never as a miss.
-  - Chains, competitors, other countries (except suppliers) and anyone suppressed are never named.
+## 0. Check the connection
+If the LeadLibrary tools (`search_businesses`, `match_trades`, `get_my_business`) are available, call `account_usage`
+to see the plan and today's limits, then `get_my_business`: when a profile is saved, confirm it in one line and skip to step 3.
+If the tools are not available, say so once: connecting is part of LeadLibrary Pro ($2.99 a month) or Pro + AI ($10),
+set up at https://lead-library.com/ai in a minute. Then carry on with the local map (`scripts/market.js`, end of this file).
 
-## Setup
-Create a folder (`MARKET_DIR`, default `./market`) containing:
-- `things.json` and `moments.json`, copied from `data/`
-- `parts/`, copied from `data/kinds-map/` or written new (below)
-- `businesses.json`: one row per business, `{ k, n, d, kinds: [kind slugs], country, city, region, ads, act, email, emailKind }`. `act` is the number of ads or listings active now. `email` is a verified address, if you have one. `emailKind` is `role` or `personal`.
-- Add `first` and `last` (dates of the oldest and newest ad or listing), `au` (who its ads speak to) and `txt` (its own description and products) for timing, proof and audience overlap.
-- optional `kinds.json`: `[{ kind, n }]`, the business count per kind, so big markets rank first.
-- optional `suppress.json`: `{ sent: [{email}], doNotContact: [email or domain] }`. These are never named and never picked as senders.
+## 1. Interview (at most 5 questions, one message)
+Ask only what the profile does not already answer:
+1. The business name and website.
+2. What it sells, in plain words.
+3. Its best customers today.
+4. Where it can serve (city, state, country, or anywhere).
+5. What they are looking for: customers, suppliers, competitors, partners, or all.
 
-Run:
-- `MARKET_DIR=./market node scripts/market.js` checks the map; it must report 0 unknown things.
-- `node scripts/market.js <kind>` shows the buyer and supplier chains for a kind.
-- `node scripts/leads.js <domain|key|name> [n]` gives the rated buyers, partners and suppliers for one business, with fit, timing and proof.
-- `node scripts/leads.js --batch 25` picks outreach senders with 3+ proven 4-5★ matches and grades the list A-F. Below C, don't send.
-- `node scripts/leads.js --qa draft.txt` checks an email draft: 50-90 words, a question, an opt-out, no hype, no em dashes, no numbers about you.
-- Set `MARKET_IMPLIED=marketing,paid-ads,websites` when every business in your list advertises, because that proves those needs. A seller of marketing then treats every business as a real buyer.
+Turn the answers into ids: `list_things` (or `node scripts/market.js --things <word>`) for what it sells and buys,
+and `find_kind` for its own kind of business. Show the ids you chose in one line and let them correct it.
 
-## Writing or extending the map
-- Do the reasoning with agents, at high reasoning effort. Give about 190 kinds to each agent, with `references/agent-brief.md`, an input file of `[slug, label, count]` and an output `parts/part-N.json`. Validate afterwards: the JSON parses, every slug is present, every id is known, and every hope is 30 words or fewer.
-- Retailers don't "sell" what they buy. Only makers, wholesalers and distributors sell raw or wholesale goods.
-- Kinds that aren't trades (vague labels, public figures, causes) get `skip: true`, so they are never named.
-- To add a thing or moment, add it to `things.json` or `moments.json` first, then use it.
-- After a change, check chains for a few kinds of different types and fix the ones that make no sense.
+## 2. Save the profile (only with consent)
+Ask: "Can I save this to your LeadLibrary account? It becomes My business on lead-library.com, where you can change
+or delete it, and it powers your matches and a Monday email of new advertisers that fit (you can turn that off)."
+Only on yes, call `save_my_business` (name, sells, customers, area, offers, weekly). They can later ask you to show,
+change or delete it (`get_my_business`, `save_my_business`, `delete_my_business`), or do it on the website.
 
-## Accuracy reviews (do these before outreach)
-Business data is noisy. In our first real run, about 80% of possible senders had a missing or wrong kind, and about 40% of the pairings a batch used were nonsense. Two agent reviews fix this. Use high-reasoning agents with no paid API.
-- **Audit senders:** every business that could receive an email is read once, using `references/audit-brief.md` at about 860 per agent, giving `fixes/senders-N.json`. Each gets the right kind, plus `send: false` for individuals, chains, sensitive and vague businesses. Add the reviewed keys to `audited.json`; only audited businesses become senders.
-- **Judge pairings:** `node scripts/leads.js --pairs 400` lists the type-to-type pairings a batch would use that nobody has judged yet. Judge them with `references/pairs-brief.md`, at about 1,200 per agent, giving `fixes/pairs-N.json`. Bad pairings are dropped, and only good ones are named.
-- **Built-in safeguards:**
-  - Loose links (staff training, referrals, broad moments) never justify a name on their own.
-  - Businesses with no kind get one guessed from their own words. A guessed kind is never a sender, and is named only with high proof.
-  - A page name that doesn't match the website shows the website instead.
-  - Named businesses are near the sender.
-  - Nobody is named in more than two emails per batch.
+## 3. Find the matches
+For each goal, `match_trades` gives the kinds to look for, best first, with a search word each:
+- customers: `goal: customers, offers`. Suppliers: `goal: suppliers, kind` (or `needs`).
+- competitors: `goal: competitors, offers, kind`. Partners: `goal: partners, kind`.
 
-## Using it for outreach
-- The email opens with the hope: the recipient's customers and who already has them. Then name the 3 proven businesses from the batch, each with one real fact from its own ad. End with a question that can be answered in five words or fewer. Follow "Email copy" in `references/HOPES.md`, including the swap test.
-- Calibrate first: a person marks the named matches good or bad. Adjust the map or the caps until two batches in a row need no corrections.
-- Contact people lawfully and politely: role or verified inboxes only, small daily batches, a clear opt-out, one inbox per website, and a log of every contact.
-  - Never send to consent-first countries (DE, IT, AT, PL), or to UK sole traders.
-  - In health and legal trades, say "refer", never "pay per referral".
+Then `search_businesses` for the top 5 to 8 kinds (`query` = its search word, plus `city`/`country` from the
+profile, `running_now: true`, and `with_email: true` when they want to email). Read the best 10 to 15 with `get_business`.
+Rate each 1-5 on fit (right business, close enough), timing (ads running now, new advertiser) and proof (its own
+text shows the need); missing data is unknown, not a miss. Skip giant brands, marketplaces and the person's own
+business. Show a short table: name, city, why it fits, rating, website. Never invent facts about a business.
+
+## 4. Offer outreach
+Ask whether they want to contact any of them. If yes:
+- `get_contacts` for the chosen businesses only (it counts toward the daily limit; say how many are left).
+- Write each email with them, following "Email copy" in `references/HOPES.md`: 50 to 90 words, one real fact from
+  that business's ad, a question answerable in five words, an opt-out line, no hype. `node scripts/leads.js --qa draft.txt` checks a draft.
+- Send only from the person's own mailbox (for example a connected Gmail), only after they approve the batch.
+  LeadLibrary never sends for them.
+- Rules: role or confirmed addresses, one email per company, small daily batches (25 to 30), keep a log of who was
+  contacted, never to Germany, Italy, Austria or Poland (consent first), and in health and legal trades say "refer", never "pay per referral".
+
+## 5. Set up their agent (optional)
+Offer a weekly routine that repeats steps 3 and 4 for new advertisers and brings drafts back for approval, never
+sending on its own. Give them this task to schedule (Claude Code: `/schedule`; other Claude apps: their scheduled tasks):
+"Every Monday: get_my_business, then find customers with match_trades and search_businesses (running_now) in my area;
+skip businesses in my contacted log; rate them; draft emails for the best 10 following lead-finder step 4; show me
+the list and drafts to approve." Mention that LeadLibrary also emails new matching advertisers every Monday.
+
+## Without LeadLibrary: the local map
+- `node scripts/market.js --things <word>` lists thing ids; `node scripts/market.js --sells id1,id2` lists the kinds
+  that buy them (with a search word each); `node scripts/market.js <kind>` shows a kind's buyers and suppliers.
+  These work with no setup, from the bundled map in `data/`.
+- With the person's own list of businesses, read `references/own-list.md`: rated buyers, suppliers and partners per
+  business (`scripts/leads.js`), A-F graded outreach batches, accuracy reviews and extending the map.
+- Hope lines, the rating rubric and the email rules are in `references/HOPES.md`.

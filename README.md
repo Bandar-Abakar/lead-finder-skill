@@ -1,29 +1,32 @@
-# market-map: a Claude Code skill
+# Lead Finder, by LeadLibrary: a Claude skill
 
-Find out who needs whom in any list of businesses:
+Ask Claude "find customers for my business" and it will:
 
-- **Buyers**: who needs what you sell. A gold wholesaler's buyers are jewellers and ring makers.
-- **Suppliers**: who sells what you need.
-- **Partners**: who meets your customer at the same moment, nearby. A ring shop partners with the wedding venue, florist and photographer in its town.
+1. **Ask a few questions** about your business: what you sell, your best customers, where you serve.
+2. **Save your profile** to your LeadLibrary account, only if you say yes. You can view, change or delete it by asking Claude, or in My business on lead-library.com.
+3. **Work out who to target** from a map of 941 kinds of business: your customers, suppliers, competitors and partners.
+4. **Find real businesses** in those trades that are advertising right now, rated 1-5 on fit, timing and proof, using the [LeadLibrary](https://lead-library.com) connector.
+5. **Write the outreach emails with you**, which you send from your own mailbox after you approve them.
+6. **Set up a weekly agent** that repeats this for new advertisers and brings you drafts to approve.
 
-Every match gets a **1-5 rating**, split into **fit** (is it the right business: need and distance) and **timing** (is now the moment: newest ad, new advertiser, momentum). It also gets a **proof** level from the business's own words, so a message only names businesses the data really supports.
+Without the connector, the map still works on its own: `node scripts/market.js --sells booking-software` lists the trades that buy what you sell, and you can rate your own list of businesses (see `references/own-list.md`).
 
-Every business kind gets a short **hope line**: a believable promise that names its real customers.
+## Connect LeadLibrary
 
-`--batch` picks outreach senders and grades the list A-F. `--qa` checks email drafts against copy rules.
+Part of LeadLibrary Pro ($2.99 a month) or Pro + AI ($10). Set up takes a minute: https://lead-library.com/ai
 
 ## Install
 
 ```bash
-git clone https://github.com/Bandar-Abakar/market-map-skill ~/.claude/skills/market-map
+git clone https://github.com/Bandar-Abakar/market-map-skill ~/.claude/skills/lead-finder
 ```
 
-Claude Code picks the skill up automatically. To use it in a single project only, clone it into that project's `.claude/skills/market-map` instead.
+Claude Code picks the skill up automatically. To use it in a single project only, clone it into that project's `.claude/skills/lead-finder` instead.
 
 ## Try the demo
 
 ```bash
-cd ~/.claude/skills/market-map
+cd ~/.claude/skills/lead-finder
 MARKET_DIR=examples/market MARKET_IMPLIED=marketing,paid-ads,websites node scripts/leads.js example-rings.test
 ```
 
@@ -34,12 +37,14 @@ The demo businesses are made up.
 | Path | What |
 |---|---|
 | `SKILL.md` | How Claude uses the skill |
+| `references/own-list.md` | Using your own list of businesses: setup, batches, accuracy reviews, extending the map |
+| `data/kinds.json` | How many businesses each kind has, so big markets rank first |
 | `data/things.json` | About 130 goods and services used for matching |
 | `data/moments.json` | About 60 customer moments (getting married, buying a home…) used for partners |
 | `data/kinds-map/` | A ready-made map of 941 common advertiser kinds: what each sells and needs, its moments, its hope line and a partner idea |
 | `references/HOPES.md` | Style guide for hope lines and partner notes, and the 1-5 rubric |
 | `references/agent-brief.md` | The brief for agents that map new kinds |
-| `scripts/market.js` | Join and check the map, and show buyer and supplier chains |
+| `scripts/market.js` | Join and check the map, buyer and supplier chains, `--things` and `--sells` |
 | `scripts/leads.js` | Rated buyers, partners and suppliers for one business |
 
 You need Node 18 or newer. There are no dependencies.
