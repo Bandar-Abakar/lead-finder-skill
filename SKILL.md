@@ -17,19 +17,20 @@ Scripts live next to this file: run them as `node <this skill's folder>/scripts/
 
   | Plan | Businesses a day | Contact lookups a day | Also |
   |---|---|---|---|
-  | Pro, $2.99 a month | 1,000 | 200 | Monday email of new advertisers |
-  | Pro + AI, $10 a month | 3,000 | 600 | List their own business in the directory (My business on the website) |
+  | Free account | 100 | none | Profile, matching, Monday email |
+  | Pro, $2.99 a month | 1,000 | 200 | Same as free |
+  | Pro + AI, $10 a month | 3,000 | 600 | List their own business in the directory |
 
   Every business a search returns counts toward the daily limit (a search that finds nothing costs almost nothing), so
-  one run returns at most about 160 businesses (`limit: 20` a search) and makes 15 `get_business` reads, unless they ask for more. Look up contacts only for the businesses they pick,
-  and never more than are left today. When a limit is reached, stop, say what is left and when it resets; mention
-  Pro + AI only then, or when they ask to list their own business.
+  one run returns at most about 160 businesses (`limit: 20` a search; on a free account, `limit: 10` and 5 searches)
+  and makes 15 `get_business` reads, unless they ask for more. Look up contacts only for the businesses they pick, and
+  never more than are left today. When a limit is reached, or a free account needs contacts, stop and say what each
+  plan adds, once: they subscribe on lead-library.com with the same Google account and keep this connection.
 - **Not connected** (no such tools: LeadLibrary is not installed, which is not a permission problem): still do steps 1 and 3
   with the local map. `--things <word>` finds the ids, `--sells <ids>` names the trades that buy them, best first. Give
-  that list with the reasons, then say once that LeadLibrary finds the real businesses in those trades that are
-  advertising now, with their contacts: part of Pro ($2.99 a month), set up at https://lead-library.com/ai in a minute.
-  Without a plan they can still search lead-library.com for free (signed in with Google: 30 contacts a day).
-  If connecting failed because their plan ended, the connect page lets them renew.
+  that list with the reasons, then offer the connection once: adding LeadLibrary at https://lead-library.com/ai and
+  signing in with Google creates their free account, so their profile is saved and you can find real businesses in
+  those trades that are advertising now. Contacts come with Pro ($2.99 a month).
 
 ## 1. Interview (at most 5 questions, one message)
 Ask only what the profile does not already answer:
@@ -37,19 +38,22 @@ Ask only what the profile does not already answer:
 2. What it sells, in plain words.
 3. Its best customers today.
 4. Where it can serve (city, state, country, or anywhere).
-5. What they are looking for: customers, suppliers, competitors, partners, or all.
+5. What they are looking for: customers, suppliers, competitors, partners, staff, or all.
 
-Turn the answers into ids: `list_things` (or `node scripts/market.js --things <word>`) for what it sells and buys,
-and `find_kind` for its own kind of business. Show the ids you chose in one line and let them correct it.
+Turn the answers into ids: `list_things` (or `node scripts/market.js --things <word>`) for what it sells and what it
+buys, and `find_kind` for its own kind of business and for the trades it named as best customers. Show the ids you
+chose in one line and let them correct it.
 
 ## 2. Save the profile (only with consent)
 Ask: "Can I save this to your LeadLibrary account? It becomes My business on lead-library.com, where you can change
 or delete it, and it powers your matches and a Monday email of new advertisers that fit (you can turn that off)."
-Only on yes, call `save_my_business` (name, sells, customers, area, offers, weekly). They can later ask you to show,
-change or delete it (`get_my_business`, `save_my_business`, `delete_my_business`), or do it on the website.
+Only on yes, call `save_my_business` with everything they told you: name, website, sells, customers, area, offers,
+needs, kind, looking_for, weekly. They can later ask you to show, change or delete it (`get_my_business`,
+`save_my_business`, `delete_my_business`), or do it in My business on the website.
 
 ## 3. Find the matches
-For each goal, `match_trades` gives the kinds to look for, best first, with a search word each:
+The trades they named as best customers come first. Then, for each goal, `match_trades` gives the kinds to look for,
+best first, with a search word each:
 - customers: `goal: customers, offers`. Suppliers: `goal: suppliers, kind` (or `needs`).
 - competitors: `goal: competitors, offers, kind`. Partners: `goal: partners, kind`.
 

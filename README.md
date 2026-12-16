@@ -13,7 +13,7 @@ Without the connector, the map still works on its own: `node scripts/market.js -
 
 ## Connect LeadLibrary
 
-Part of LeadLibrary Pro ($2.99 a month) or Pro + AI ($10). Set up takes a minute: https://lead-library.com/ai
+Free with a LeadLibrary account: add it at https://lead-library.com/ai and sign in with Google. A free account saves your profile, finds the right trades and runs a small search (100 businesses a day). Emails and phone numbers come with Pro ($2.99 a month) or Pro + AI ($10).
 
 ## Install
 
