@@ -18,7 +18,7 @@ Part of LeadLibrary Pro ($2.99 a month) or Pro + AI ($10). Set up takes a minute
 ## Install
 
 ```bash
-git clone https://github.com/Bandar-Abakar/market-map-skill ~/.claude/skills/lead-finder
+git clone https://github.com/Bandar-Abakar/lead-finder-skill ~/.claude/skills/lead-finder
 ```
 
 Claude Code picks the skill up automatically. To use it in a single project only, clone it into that project's `.claude/skills/lead-finder` instead.
